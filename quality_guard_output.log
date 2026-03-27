@@ -1,0 +1,36 @@
+2026-03-27 01:22:17,114 [INFO] ============================================================
+2026-03-27 01:22:17,114 [INFO] QUALITY GUARD - Автономный мониторинг
+2026-03-27 01:22:17,114 [INFO] ============================================================
+2026-03-27 01:22:17,115 [INFO] Quality parameters: {'min_trades': 10, 'min_sharpe': 0.8, 'min_wr': 0.6}
+2026-03-27 01:22:17,115 [INFO] Check interval: 60 seconds
+2026-03-27 01:22:17,115 [INFO] 
+2026-03-27 01:22:17,115 [INFO] 
+[Check 1] 2026-03-27 01:22:17
+2026-03-27 01:22:17,243 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-27 01:22:17,243 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-27 01:22:17,243 [ERROR] Log not updated for 99.4 minutes (threshold: 10)
+2026-03-27 01:22:17,310 [INFO] Progress: 25000 tested - OK
+2026-03-27 01:22:17,330 [INFO] Quality parameters OK ✓
+2026-03-27 01:22:17,330 [WARNING] Issues detected, attempting restart...
+2026-03-27 01:22:17,330 [INFO] ============================================================
+2026-03-27 01:22:17,330 [INFO] ATTEMPTING RESTART...
+2026-03-27 01:22:17,330 [INFO] ============================================================
+2026-03-27 01:22:17,330 [INFO] Killing existing processes...
+2026-03-27 01:22:22,407 [INFO] Starting optimization...
+2026-03-27 01:22:22,420 [INFO] Restarted with PID: 25451
+2026-03-27 01:22:22,420 [INFO] Check complete, waiting 60 seconds...
+2026-03-27 01:23:22,421 [INFO] 
+[Check 2] 2026-03-27 01:23:22
+2026-03-27 01:23:22,552 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-27 01:23:22,552 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-27 01:23:22,552 [ERROR] Log not updated for 100.5 minutes (threshold: 10)
+2026-03-27 01:23:22,618 [INFO] Progress: 25000 tested - OK
+2026-03-27 01:23:22,639 [INFO] Quality parameters OK ✓
+2026-03-27 01:23:22,639 [WARNING] Issues detected, attempting restart...
+2026-03-27 01:23:22,639 [INFO] ============================================================
+2026-03-27 01:23:22,639 [INFO] ATTEMPTING RESTART...
+2026-03-27 01:23:22,640 [INFO] ============================================================
+2026-03-27 01:23:22,640 [INFO] Killing existing processes...
+2026-03-27 01:23:27,718 [INFO] Starting optimization...
+2026-03-27 01:23:27,731 [INFO] Restarted with PID: 25597
+2026-03-27 01:23:27,731 [INFO] Check complete, waiting 60 seconds...

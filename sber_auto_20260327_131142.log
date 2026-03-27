@@ -1,0 +1,56 @@
+2026-03-27 13:11:43,966 [INFO] [53498] ================================================================================
+2026-03-27 13:11:43,966 [INFO] [53498] SBER OPTIMIZATION - 8 CORES WITH FORK METHOD
+2026-03-27 13:11:43,966 [INFO] [53498] ================================================================================
+2026-03-27 13:11:43,966 [INFO] [53498] Loading config and data...
+2026-03-27 13:11:44,019 [INFO] [53498] Data loaded: 764 days
+2026-03-27 13:11:44,019 [INFO] [53498] Generating combinations...
+2026-03-27 13:11:44,020 [INFO] [53498] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-27 13:11:45,022 [INFO] [53498] Generated 1189485 parameter combinations for SBER
+2026-03-27 13:11:45,022 [INFO] [53498] Total combinations: 1,189,485
+2026-03-27 13:11:45,804 [INFO] [53498] Combinations shuffled with fixed seed for consistent distribution
+2026-03-27 13:11:45,853 [INFO] [53498] Split into 8 chunks:
+2026-03-27 13:11:45,853 [INFO] [53498]   Chunk 1: 148,685 combinations
+2026-03-27 13:11:45,853 [INFO] [53498]   Chunk 2: 148,685 combinations
+2026-03-27 13:11:45,853 [INFO] [53498]   Chunk 3: 148,685 combinations
+2026-03-27 13:11:45,853 [INFO] [53498]   Chunk 4: 148,685 combinations
+2026-03-27 13:11:45,853 [INFO] [53498]   Chunk 5: 148,685 combinations
+2026-03-27 13:11:45,853 [INFO] [53498]   Chunk 6: 148,685 combinations
+2026-03-27 13:11:45,854 [INFO] [53498]   Chunk 7: 148,685 combinations
+2026-03-27 13:11:45,854 [INFO] [53498]   Chunk 8: 148,690 combinations
+2026-03-27 13:11:45,858 [INFO] [53498] 
+================================================================================
+2026-03-27 13:11:45,858 [INFO] [53498] STARTING 8 WORKERS - 2026-03-27 13:11:45
+2026-03-27 13:11:45,858 [INFO] [53498] ================================================================================
+
+2026-03-27 13:11:46,445 [INFO] [53507] Worker loaded 764 days of data
+2026-03-27 13:11:46,447 [INFO] [53507] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-27 13:11:46,641 [INFO] [53508] Worker loaded 764 days of data
+2026-03-27 13:11:46,644 [INFO] [53508] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-27 13:11:46,832 [INFO] [53509] Worker loaded 764 days of data
+2026-03-27 13:11:46,834 [INFO] [53509] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-27 13:11:47,049 [INFO] [53510] Worker loaded 764 days of data
+2026-03-27 13:11:47,051 [INFO] [53510] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-27 13:11:47,267 [INFO] [53511] Worker loaded 764 days of data
+2026-03-27 13:11:47,269 [INFO] [53511] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-27 13:11:47,512 [INFO] [53512] Worker loaded 764 days of data
+2026-03-27 13:11:47,514 [INFO] [53512] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-27 13:11:47,718 [INFO] [53513] Worker loaded 764 days of data
+2026-03-27 13:11:47,721 [INFO] [53513] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-27 13:11:47,960 [INFO] [53514] Worker loaded 764 days of data
+2026-03-27 13:11:47,963 [INFO] [53514] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-27 13:13:38,541 [INFO] [53508] Tested: 1000/148685, Passed: 0
+2026-03-27 13:13:38,638 [INFO] [53507] Tested: 1000/148685, Passed: 0
+2026-03-27 13:13:39,044 [INFO] [53509] Tested: 1000/148685, Passed: 0
+2026-03-27 13:13:39,450 [INFO] [53511] Tested: 1000/148685, Passed: 0
+2026-03-27 13:13:39,694 [INFO] [53510] Tested: 1000/148685, Passed: 0
+2026-03-27 13:13:39,902 [INFO] [53512] Tested: 1000/148685, Passed: 1
+2026-03-27 13:13:39,937 [INFO] [53514] Tested: 1000/148690, Passed: 0
+2026-03-27 13:13:40,454 [INFO] [53513] Tested: 1000/148685, Passed: 0
+2026-03-27 13:15:29,838 [INFO] [53508] Tested: 2000/148685, Passed: 0
+2026-03-27 13:15:30,865 [INFO] [53507] Tested: 2000/148685, Passed: 0
+2026-03-27 13:15:31,219 [INFO] [53511] Tested: 2000/148685, Passed: 0
+2026-03-27 13:15:31,318 [INFO] [53509] Tested: 2000/148685, Passed: 0
+2026-03-27 13:15:31,504 [INFO] [53510] Tested: 2000/148685, Passed: 0
+2026-03-27 13:15:31,694 [INFO] [53512] Tested: 2000/148685, Passed: 1
+2026-03-27 13:15:32,177 [INFO] [53514] Tested: 2000/148690, Passed: 0
+2026-03-27 13:15:32,572 [INFO] [53513] Tested: 2000/148685, Passed: 0

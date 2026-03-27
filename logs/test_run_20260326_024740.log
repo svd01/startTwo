@@ -1,0 +1,7 @@
+2026-03-26 02:47:40,701 [INFO] ================================================================================
+2026-03-26 02:47:40,702 [INFO] STARTWO TEST RUN - 1 TICKER
+2026-03-26 02:47:40,702 [INFO] ================================================================================
+2026-03-26 02:47:40,722 [INFO] Testing with: SBER
+2026-03-26 02:47:40,740 [INFO] Loaded SBER: 510 days
+2026-03-26 02:47:40,740 [INFO] Optimizer initialized with 5 strategies + Walk-Forward + backtesting.py library
+2026-03-26 02:47:40,740 [INFO] [SBER] Starting optimization...

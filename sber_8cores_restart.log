@@ -1,0 +1,80 @@
+2026-03-27 01:23:29,535 [INFO] [25597] ================================================================================
+2026-03-27 01:23:29,536 [INFO] [25597] SBER OPTIMIZATION - 8 CORES WITH FORK METHOD
+2026-03-27 01:23:29,536 [INFO] [25597] ================================================================================
+2026-03-27 01:23:29,536 [INFO] [25597] Loading config and data...
+2026-03-27 01:23:29,588 [INFO] [25597] Data loaded: 764 days
+2026-03-27 01:23:29,588 [INFO] [25597] Generating combinations...
+2026-03-27 01:23:29,588 [INFO] [25597] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-27 01:23:30,559 [INFO] [25597] Generated 1189485 parameter combinations for SBER
+2026-03-27 01:23:30,559 [INFO] [25597] Total combinations: 1,189,485
+2026-03-27 01:23:31,238 [INFO] [25597] Combinations shuffled for even distribution
+2026-03-27 01:23:31,274 [INFO] [25597] Split into 8 chunks:
+2026-03-27 01:23:31,274 [INFO] [25597]   Chunk 1: 148,685 combinations
+2026-03-27 01:23:31,274 [INFO] [25597]   Chunk 2: 148,685 combinations
+2026-03-27 01:23:31,274 [INFO] [25597]   Chunk 3: 148,685 combinations
+2026-03-27 01:23:31,274 [INFO] [25597]   Chunk 4: 148,685 combinations
+2026-03-27 01:23:31,275 [INFO] [25597]   Chunk 5: 148,685 combinations
+2026-03-27 01:23:31,275 [INFO] [25597]   Chunk 6: 148,685 combinations
+2026-03-27 01:23:31,275 [INFO] [25597]   Chunk 7: 148,685 combinations
+2026-03-27 01:23:31,275 [INFO] [25597]   Chunk 8: 148,690 combinations
+2026-03-27 01:23:31,278 [INFO] [25597] 
+================================================================================
+2026-03-27 01:23:31,278 [INFO] [25597] STARTING 8 WORKERS - 2026-03-27 01:23:31
+2026-03-27 01:23:31,278 [INFO] [25597] ================================================================================
+
+2026-03-27 01:23:31,734 [INFO] [25598] Worker loaded 764 days of data
+2026-03-27 01:23:31,735 [INFO] [25598] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-27 01:23:31,863 [INFO] [25599] Worker loaded 764 days of data
+2026-03-27 01:23:31,865 [INFO] [25599] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-27 01:23:31,994 [INFO] [25600] Worker loaded 764 days of data
+2026-03-27 01:23:31,996 [INFO] [25600] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-27 01:23:32,133 [INFO] [25601] Worker loaded 764 days of data
+2026-03-27 01:23:32,135 [INFO] [25601] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-27 01:23:32,277 [INFO] [25602] Worker loaded 764 days of data
+2026-03-27 01:23:32,278 [INFO] [25602] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+2026-03-27 01:23:32,427 [INFO] [25603] Worker loaded 764 days of data
+2026-03-27 01:23:32,428 [INFO] [25603] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-27 01:23:32,566 [INFO] [25604] Worker loaded 764 days of data
+2026-03-27 01:23:32,567 [INFO] [25604] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-27 01:23:32,701 [INFO] [25605] Worker loaded 764 days of data
+2026-03-27 01:23:32,703 [INFO] [25605] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()

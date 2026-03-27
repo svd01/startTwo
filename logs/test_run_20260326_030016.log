@@ -1,0 +1,27 @@
+2026-03-26 03:00:16,684 [INFO] ================================================================================
+2026-03-26 03:00:16,685 [INFO] STARTWO TEST RUN - 1 TICKER
+2026-03-26 03:00:16,685 [INFO] ================================================================================
+2026-03-26 03:00:17,126 [INFO] Testing with: SBER
+2026-03-26 03:00:17,170 [INFO] Loaded SBER: 510 days
+2026-03-26 03:00:17,171 [INFO] Optimizer initialized with 5 strategies + Walk-Forward + backtesting.py library
+2026-03-26 03:00:17,171 [INFO] [SBER] Starting optimization...
+2026-03-26 03:00:17,404 [INFO] [SBER] Regime: bear
+2026-03-26 03:00:26,932 [INFO] Generated 594495 parameter combinations for SBER
+2026-03-26 03:00:58,092 [INFO] [SBER] Tested: 1000/594495, Passed: 0
+2026-03-26 03:01:29,772 [INFO] [SBER] Tested: 2000/594495, Passed: 0
+2026-03-26 03:02:03,603 [INFO] [SBER] Tested: 3000/594495, Passed: 0
+2026-03-26 03:02:44,784 [INFO] [SBER] Tested: 4000/594495, Passed: 0
+2026-03-26 03:03:20,891 [INFO] [SBER] Tested: 5000/594495, Passed: 0
+2026-03-26 03:03:54,906 [INFO] [SBER] Tested: 6000/594495, Passed: 0
+2026-03-26 03:04:29,620 [INFO] [SBER] Tested: 7000/594495, Passed: 0
+2026-03-26 03:05:03,817 [INFO] [SBER] Tested: 8000/594495, Passed: 0
+2026-03-26 03:05:38,256 [INFO] [SBER] Tested: 9000/594495, Passed: 0
+2026-03-26 03:06:12,866 [INFO] [SBER] Tested: 10000/594495, Passed: 0
+2026-03-26 03:06:48,131 [INFO] [SBER] Tested: 11000/594495, Passed: 0
+2026-03-26 03:07:23,304 [INFO] [SBER] Tested: 12000/594495, Passed: 0
+2026-03-26 03:07:59,183 [INFO] [SBER] Tested: 13000/594495, Passed: 0
+2026-03-26 03:08:36,138 [INFO] [SBER] Tested: 14000/594495, Passed: 0
+2026-03-26 03:09:11,014 [INFO] [SBER] Tested: 15000/594495, Passed: 0
+2026-03-26 03:09:45,354 [INFO] [SBER] Tested: 16000/594495, Passed: 0
+2026-03-26 03:10:19,319 [INFO] [SBER] Tested: 17000/594495, Passed: 0
+2026-03-26 03:10:52,682 [INFO] [SBER] Tested: 18000/594495, Passed: 0

@@ -1,0 +1,22 @@
+2026-03-27 14:46:35,516 [INFO] [58248] ================================================================================
+2026-03-27 14:46:35,517 [INFO] [58248] LKOH OPTIMIZATION - 2 WORKERS
+2026-03-27 14:46:35,517 [INFO] [58248] ================================================================================
+2026-03-27 14:46:35,517 [INFO] [58248] Loading config and data...
+2026-03-27 14:46:35,583 [INFO] [58248] Data loaded: 764 days
+2026-03-27 14:46:35,583 [INFO] [58248] Generating combinations...
+2026-03-27 14:46:35,583 [INFO] [58248] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-27 14:46:37,142 [INFO] [58248] Generated 1189485 parameter combinations for LKOH
+2026-03-27 14:46:37,142 [INFO] [58248] Total combinations: 1,189,485
+2026-03-27 14:46:38,030 [INFO] [58248] Combinations shuffled for even distribution
+2026-03-27 14:46:38,073 [INFO] [58248] Split into 2 chunks:
+2026-03-27 14:46:38,073 [INFO] [58248]   Chunk 1: 594,742 combinations
+2026-03-27 14:46:38,073 [INFO] [58248]   Chunk 2: 594,743 combinations
+2026-03-27 14:46:38,074 [INFO] [58248] 
+================================================================================
+2026-03-27 14:46:38,074 [INFO] [58248] STARTING 2 WORKERS - 2026-03-27 14:46:38
+2026-03-27 14:46:38,074 [INFO] [58248] ================================================================================
+
+2026-03-27 14:46:41,180 [INFO] [58251] Worker loaded 764 days of data
+2026-03-27 14:46:41,186 [INFO] [58251] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-27 14:46:42,308 [INFO] [58252] Worker loaded 764 days of data
+2026-03-27 14:46:42,311 [INFO] [58252] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library

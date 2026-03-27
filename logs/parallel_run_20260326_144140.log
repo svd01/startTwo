@@ -1,0 +1,57 @@
+2026-03-26 14:41:40,441 [INFO] [789] ================================================================================
+2026-03-26 14:41:40,441 [INFO] [789] STARTWO PARALLEL RUN - 8 CORES (FIXED)
+2026-03-26 14:41:40,441 [INFO] [789] ================================================================================
+2026-03-26 14:41:40,465 [INFO] [789] Config loaded
+2026-03-26 14:41:40,472 [INFO] [789] Tickers to process: 97
+2026-03-26 14:41:40,473 [INFO] [789] Checkpoint manager initialized: checkpoints
+2026-03-26 14:41:40,473 [INFO] [789] Already completed: 0
+2026-03-26 14:41:40,473 [INFO] [789] Remaining to process: 97
+2026-03-26 14:41:40,473 [INFO] [789] Starting parallel processing with 8 workers...
+2026-03-26 14:41:40,503 [INFO] [791] [AFKS] Starting...
+2026-03-26 14:41:40,503 [INFO] [793] [AKRN] Starting...
+2026-03-26 14:41:40,503 [INFO] [792] [AFLT] Starting...
+2026-03-26 14:41:40,504 [INFO] [794] [ALRS] Starting...
+2026-03-26 14:41:40,504 [INFO] [795] [AQUA] Starting...
+2026-03-26 14:41:40,505 [INFO] [796] [ASTR] Starting...
+2026-03-26 14:41:40,505 [INFO] [797] [BANE] Starting...
+2026-03-26 14:41:40,506 [INFO] [798] [BANEP] Starting...
+2026-03-26 14:41:40,571 [INFO] [793] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-26 14:41:40,572 [INFO] [793] [AKRN] Starting optimization...
+2026-03-26 14:41:40,573 [INFO] [798] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-26 14:41:40,573 [INFO] [797] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-26 14:41:40,574 [INFO] [796] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-26 14:41:40,574 [INFO] [792] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-26 14:41:40,574 [INFO] [795] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-26 14:41:40,574 [INFO] [791] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-26 14:41:40,574 [INFO] [797] [BANE] Starting optimization...
+2026-03-26 14:41:40,574 [INFO] [798] [BANEP] Starting optimization...
+2026-03-26 14:41:40,575 [INFO] [796] [ASTR] Starting optimization...
+2026-03-26 14:41:40,575 [INFO] [792] [AFLT] Starting optimization...
+2026-03-26 14:41:40,575 [INFO] [791] [AFKS] Starting optimization...
+2026-03-26 14:41:40,575 [INFO] [795] [AQUA] Starting optimization...
+2026-03-26 14:41:40,577 [INFO] [794] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-26 14:41:40,578 [INFO] [794] [ALRS] Starting optimization...
+2026-03-26 14:41:40,583 [INFO] [793] [AKRN] Regime: bear
+2026-03-26 14:41:40,585 [INFO] [798] [BANEP] Regime: bear
+2026-03-26 14:41:40,585 [INFO] [796] [ASTR] Regime: bear
+2026-03-26 14:41:40,586 [INFO] [792] [AFLT] Regime: bull
+2026-03-26 14:41:40,586 [INFO] [791] [AFKS] Regime: bear
+2026-03-26 14:41:40,586 [INFO] [797] [BANE] Regime: bull
+2026-03-26 14:41:40,588 [INFO] [795] [AQUA] Regime: bull
+2026-03-26 14:41:40,589 [INFO] [794] [ALRS] Regime: bull
+2026-03-26 14:41:41,940 [INFO] [793] Generated 1189485 parameter combinations for AKRN
+2026-03-26 14:41:41,941 [INFO] [798] Generated 1189485 parameter combinations for BANEP
+2026-03-26 14:41:41,981 [INFO] [795] Generated 1189485 parameter combinations for AQUA
+2026-03-26 14:41:41,990 [INFO] [791] Generated 1189485 parameter combinations for AFKS
+2026-03-26 14:41:41,991 [INFO] [794] Generated 1189485 parameter combinations for ALRS
+2026-03-26 14:41:41,994 [INFO] [797] Generated 1189485 parameter combinations for BANE
+2026-03-26 14:41:41,996 [INFO] [792] Generated 1189485 parameter combinations for AFLT
+2026-03-26 14:41:42,001 [INFO] [796] Generated 1189485 parameter combinations for ASTR
+2026-03-26 14:43:34,598 [INFO] [793] [AKRN] Tested: 1000/1189485, Passed: 0
+2026-03-26 14:43:55,510 [INFO] [795] [AQUA] Tested: 1000/1189485, Passed: 0
+2026-03-26 14:43:56,934 [INFO] [792] [AFLT] Tested: 1000/1189485, Passed: 0
+2026-03-26 14:43:57,221 [INFO] [791] [AFKS] Tested: 1000/1189485, Passed: 0
+2026-03-26 14:43:57,254 [INFO] [797] [BANE] Tested: 1000/1189485, Passed: 0
+2026-03-26 14:43:57,944 [INFO] [794] [ALRS] Tested: 1000/1189485, Passed: 0
+2026-03-26 14:43:58,295 [INFO] [796] [ASTR] Tested: 1000/1189485, Passed: 0
+2026-03-26 14:43:58,557 [INFO] [798] [BANEP] Tested: 1000/1189485, Passed: 0

@@ -1,0 +1,29 @@
+2026-03-26 02:48:09,540 [INFO] ================================================================================
+2026-03-26 02:48:09,540 [INFO] STARTWO TEST RUN - 1 TICKER
+2026-03-26 02:48:09,540 [INFO] ================================================================================
+2026-03-26 02:48:09,565 [INFO] Testing with: SBER
+2026-03-26 02:48:09,585 [INFO] Loaded SBER: 510 days
+2026-03-26 02:48:09,585 [INFO] Optimizer initialized with 5 strategies + Walk-Forward + backtesting.py library
+2026-03-26 02:48:09,585 [INFO] [SBER] Starting optimization...
+2026-03-26 02:48:09,589 [INFO] [SBER] Regime: bear
+2026-03-26 02:48:10,171 [INFO] Generated 594495 parameter combinations for SBER
+2026-03-26 02:48:12,105 [INFO] [SBER] Tested: 1000/594495, Passed: 0
+2026-03-26 02:48:13,880 [INFO] [SBER] Tested: 2000/594495, Passed: 0
+2026-03-26 02:48:15,708 [INFO] [SBER] Tested: 3000/594495, Passed: 0
+2026-03-26 02:48:17,911 [INFO] [SBER] Tested: 4000/594495, Passed: 0
+2026-03-26 02:48:22,320 [INFO] [SBER] Tested: 5000/594495, Passed: 0
+2026-03-26 02:48:27,231 [INFO] [SBER] Tested: 6000/594495, Passed: 0
+2026-03-26 02:48:32,235 [INFO] [SBER] Tested: 7000/594495, Passed: 0
+2026-03-26 02:48:37,313 [INFO] [SBER] Tested: 8000/594495, Passed: 0
+2026-03-26 02:48:42,855 [INFO] [SBER] Tested: 9000/594495, Passed: 0
+2026-03-26 02:48:49,430 [INFO] [SBER] Tested: 10000/594495, Passed: 0
+2026-03-26 02:48:56,315 [INFO] [SBER] Tested: 11000/594495, Passed: 0
+2026-03-26 02:49:05,829 [INFO] [SBER] Tested: 12000/594495, Passed: 0
+2026-03-26 02:49:16,583 [INFO] [SBER] Tested: 13000/594495, Passed: 0
+2026-03-26 02:49:27,624 [INFO] [SBER] Tested: 14000/594495, Passed: 0
+2026-03-26 02:49:40,443 [INFO] [SBER] Tested: 15000/594495, Passed: 0
+2026-03-26 02:49:56,188 [INFO] [SBER] Tested: 16000/594495, Passed: 0
+2026-03-26 02:50:12,858 [INFO] [SBER] Tested: 17000/594495, Passed: 0
+2026-03-26 02:50:31,452 [INFO] [SBER] Tested: 18000/594495, Passed: 0
+2026-03-26 02:50:51,467 [INFO] [SBER] Tested: 19000/594495, Passed: 0
+2026-03-26 02:51:16,577 [INFO] [SBER] Tested: 20000/594495, Passed: 0

@@ -1,0 +1,24 @@
+2026-03-27 13:22:35,518 [INFO] [54048] ================================================================================
+2026-03-27 13:22:35,519 [INFO] [54048] SBER OPTIMIZATION - 8 CORES WITH FORK METHOD
+2026-03-27 13:22:35,519 [INFO] [54048] ================================================================================
+2026-03-27 13:22:35,519 [INFO] [54048] Loading config and data...
+2026-03-27 13:22:35,571 [INFO] [54048] Data loaded: 764 days
+2026-03-27 13:22:35,572 [INFO] [54048] Generating combinations...
+2026-03-27 13:22:35,572 [INFO] [54048] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-27 13:22:36,525 [INFO] [54048] Generated 1189485 parameter combinations for SBER
+2026-03-27 13:22:36,525 [INFO] [54048] Total combinations: 1,189,485
+2026-03-27 13:22:37,164 [INFO] [54048] Combinations shuffled with fixed seed for consistent distribution
+2026-03-27 13:22:37,197 [INFO] [54048] Split into 2 chunks:
+2026-03-27 13:22:37,197 [INFO] [54048]   Chunk 1: 594,742 combinations
+2026-03-27 13:22:37,197 [INFO] [54048]   Chunk 2: 594,743 combinations
+2026-03-27 13:22:37,200 [INFO] [54048] 
+================================================================================
+2026-03-27 13:22:37,201 [INFO] [54048] STARTING 2 WORKERS - 2026-03-27 13:22:37
+2026-03-27 13:22:37,201 [INFO] [54048] ================================================================================
+
+2026-03-27 13:22:38,778 [INFO] [54050] Worker loaded 764 days of data
+2026-03-27 13:22:38,779 [INFO] [54050] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-27 13:22:39,311 [INFO] [54051] Worker loaded 764 days of data
+2026-03-27 13:22:39,312 [INFO] [54051] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-27 13:23:39,111 [INFO] [54050] Tested: 1000/594742, Passed: 0
+2026-03-27 13:23:39,647 [INFO] [54051] Tested: 1000/594743, Passed: 0

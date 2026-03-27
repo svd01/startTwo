@@ -1,0 +1,351 @@
+2026-03-27 00:12:13,163 [INFO] ================================================================================
+2026-03-27 00:12:13,164 [INFO] AUTO STARTER - Monitoring SBER optimization
+2026-03-27 00:12:13,164 [INFO] ================================================================================
+2026-03-27 00:12:13,432 [INFO] SBER running - 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 00:17:13,587 [INFO] SBER process not found - checking if completed...
+2026-03-27 00:17:13,759 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 00:17:13,893 [WARNING] SBER process died without completion markers
+2026-03-27 00:18:14,051 [INFO] SBER process not found - checking if completed...
+2026-03-27 00:18:14,183 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 00:18:14,316 [WARNING] SBER process died without completion markers
+2026-03-27 00:19:14,438 [INFO] SBER process not found - checking if completed...
+2026-03-27 00:19:14,560 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 00:19:14,685 [WARNING] SBER process died without completion markers
+2026-03-27 00:20:14,810 [INFO] SBER process not found - checking if completed...
+2026-03-27 00:20:14,932 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 00:20:15,054 [WARNING] SBER process died without completion markers
+2026-03-27 00:21:15,366 [INFO] SBER running - 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 00:26:15,472 [INFO] SBER process not found - checking if completed...
+2026-03-27 00:26:15,590 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 00:26:15,708 [WARNING] SBER process died without completion markers
+2026-03-27 00:27:15,813 [INFO] SBER process not found - checking if completed...
+2026-03-27 00:27:15,930 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 00:27:16,050 [WARNING] SBER process died without completion markers
+2026-03-27 00:28:16,156 [INFO] SBER process not found - checking if completed...
+2026-03-27 00:28:16,273 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 00:28:16,391 [WARNING] SBER process died without completion markers
+2026-03-27 00:29:16,497 [INFO] SBER process not found - checking if completed...
+2026-03-27 00:29:16,614 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 00:29:16,732 [WARNING] SBER process died without completion markers
+2026-03-27 00:30:16,847 [INFO] SBER process not found - checking if completed...
+2026-03-27 00:30:16,966 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 00:30:17,085 [WARNING] SBER process died without completion markers
+2026-03-27 00:31:17,351 [INFO] SBER running - 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 00:36:17,464 [INFO] SBER process not found - checking if completed...
+2026-03-27 00:36:17,581 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 00:36:17,699 [WARNING] SBER process died without completion markers
+2026-03-27 00:37:17,803 [INFO] SBER process not found - checking if completed...
+2026-03-27 00:37:17,920 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 00:37:18,038 [WARNING] SBER process died without completion markers
+2026-03-27 00:38:18,326 [INFO] SBER running - 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 00:43:18,614 [INFO] SBER running - 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 00:48:18,725 [INFO] SBER process not found - checking if completed...
+2026-03-27 00:48:18,845 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 00:48:18,966 [WARNING] SBER process died without completion markers
+2026-03-27 00:49:19,080 [INFO] SBER process not found - checking if completed...
+2026-03-27 00:49:19,201 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 00:49:19,321 [WARNING] SBER process died without completion markers
+2026-03-27 00:50:19,436 [INFO] SBER process not found - checking if completed...
+2026-03-27 00:50:19,557 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 00:50:19,679 [WARNING] SBER process died without completion markers
+2026-03-27 00:51:19,963 [INFO] SBER running - 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 00:56:20,248 [INFO] SBER running - 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 01:01:20,341 [INFO] SBER process not found - checking if completed...
+2026-03-27 01:01:20,458 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 01:01:20,576 [WARNING] SBER process died without completion markers
+2026-03-27 01:02:20,686 [INFO] SBER process not found - checking if completed...
+2026-03-27 01:02:20,803 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 01:02:20,921 [WARNING] SBER process died without completion markers
+2026-03-27 01:03:21,025 [INFO] SBER process not found - checking if completed...
+2026-03-27 01:03:21,142 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 01:03:21,260 [WARNING] SBER process died without completion markers
+2026-03-27 01:04:21,368 [INFO] SBER process not found - checking if completed...
+2026-03-27 01:04:21,487 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 01:04:21,605 [WARNING] SBER process died without completion markers
+2026-03-27 01:05:21,711 [INFO] SBER process not found - checking if completed...
+2026-03-27 01:05:21,828 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 01:05:21,946 [WARNING] SBER process died without completion markers
+2026-03-27 01:06:22,054 [INFO] SBER process not found - checking if completed...
+2026-03-27 01:06:22,173 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 01:06:22,292 [WARNING] SBER process died without completion markers
+2026-03-27 01:07:22,398 [INFO] SBER process not found - checking if completed...
+2026-03-27 01:07:22,515 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 01:07:22,633 [WARNING] SBER process died without completion markers
+2026-03-27 01:08:22,743 [INFO] SBER process not found - checking if completed...
+2026-03-27 01:08:22,862 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 01:08:22,980 [WARNING] SBER process died without completion markers
+2026-03-27 01:09:23,094 [INFO] SBER process not found - checking if completed...
+2026-03-27 01:09:23,211 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 01:09:23,329 [WARNING] SBER process died without completion markers
+2026-03-27 01:10:23,438 [INFO] SBER process not found - checking if completed...
+2026-03-27 01:10:23,556 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 01:10:23,677 [WARNING] SBER process died without completion markers
+2026-03-27 01:11:23,947 [INFO] SBER running - 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 01:16:24,061 [INFO] SBER process not found - checking if completed...
+2026-03-27 01:16:24,178 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 01:16:24,297 [WARNING] SBER process died without completion markers
+2026-03-27 01:17:24,405 [INFO] SBER process not found - checking if completed...
+2026-03-27 01:17:24,523 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 01:17:24,642 [WARNING] SBER process died without completion markers
+2026-03-27 01:18:24,753 [INFO] SBER process not found - checking if completed...
+2026-03-27 01:18:24,870 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 01:18:24,988 [WARNING] SBER process died without completion markers
+2026-03-27 01:19:25,100 [INFO] SBER process not found - checking if completed...
+2026-03-27 01:19:25,218 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 01:19:25,338 [WARNING] SBER process died without completion markers
+2026-03-27 01:20:25,452 [INFO] SBER process not found - checking if completed...
+2026-03-27 01:20:25,570 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 01:20:25,689 [WARNING] SBER process died without completion markers
+2026-03-27 01:21:25,802 [INFO] SBER process not found - checking if completed...
+2026-03-27 01:21:25,920 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 01:21:26,039 [WARNING] SBER process died without completion markers
+2026-03-27 01:22:26,270 [INFO] SBER running - 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+d: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 01:05:38,693 [WARNING] SBER process died without completion markers
+2026-03-27 01:06:38,800 [INFO] SBER process not found - checking if completed...
+2026-03-27 01:06:38,918 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 01:06:39,036 [WARNING] SBER process died without completion markers
+2026-03-27 01:07:39,147 [INFO] SBER process not found - checking if completed...
+2026-03-27 01:07:39,264 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 01:07:39,383 [WARNING] SBER process died without completion markers
+2026-03-27 01:08:39,496 [INFO] SBER process not found - checking if completed...
+2026-03-27 01:08:39,613 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 01:08:39,732 [WARNING] SBER process died without completion markers
+2026-03-27 01:09:39,842 [INFO] SBER process not found - checking if completed...
+2026-03-27 01:09:39,961 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 01:09:40,080 [WARNING] SBER process died without completion markers
+2026-03-27 01:10:40,348 [INFO] SBER running - 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 01:15:40,463 [INFO] SBER process not found - checking if completed...
+2026-03-27 01:15:40,582 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 01:15:40,700 [WARNING] SBER process died without completion markers
+2026-03-27 01:16:40,814 [INFO] SBER process not found - checking if completed...
+2026-03-27 01:16:40,932 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 01:16:41,051 [WARNING] SBER process died without completion markers
+2026-03-27 01:17:41,166 [INFO] SBER process not found - checking if completed...
+2026-03-27 01:17:41,284 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 01:17:41,402 [WARNING] SBER process died without completion markers
+2026-03-27 01:18:41,515 [INFO] SBER process not found - checking if completed...
+2026-03-27 01:18:41,633 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 01:18:41,752 [WARNING] SBER process died without completion markers
+2026-03-27 01:19:41,864 [INFO] SBER process not found - checking if completed...
+2026-03-27 01:19:41,981 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 01:19:42,100 [WARNING] SBER process died without completion markers
+2026-03-27 01:20:42,209 [INFO] SBER process not found - checking if completed...
+2026-03-27 01:20:42,328 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 01:20:42,446 [WARNING] SBER process died without completion markers
+2026-03-27 01:21:42,559 [INFO] SBER process not found - checking if completed...
+2026-03-27 01:21:42,678 [INFO] Last SBER progress: 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-27 01:21:42,799 [WARNING] SBER process died without completion markers
+2026-03-27 01:22:43,060 [INFO] SBER running - 2026-03-26 23:41:54,438 [INFO] [19080] Tested: 25000/148685, Passed: 3
+2026-03-26 23:41:54,600 [INFO] [19083] Tested: 25000/148685, Passed: 1
+2026-03-26 23:41:54,653 [INFO] [19082] Tested: 25000/148685, Passed: 0
+2026-03-26 23:41:54,923 [INFO] [19079] Tested: 25000/148685, Passed: 2
+2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0

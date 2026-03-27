@@ -1,0 +1,266 @@
+2026-03-27 12:16:12,994 [INFO] [50822] ================================================================================
+2026-03-27 12:16:12,994 [INFO] [50822] SBER OPTIMIZATION - 8 CORES WITH FORK METHOD
+2026-03-27 12:16:12,994 [INFO] [50822] ================================================================================
+2026-03-27 12:16:12,994 [INFO] [50822] Loading config and data...
+2026-03-27 12:16:13,046 [INFO] [50822] Data loaded: 764 days
+2026-03-27 12:16:13,046 [INFO] [50822] Generating combinations...
+2026-03-27 12:16:13,046 [INFO] [50822] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-27 12:16:14,008 [INFO] [50822] Generated 1189485 parameter combinations for SBER
+2026-03-27 12:16:14,009 [INFO] [50822] Total combinations: 1,189,485
+2026-03-27 12:16:14,652 [INFO] [50822] Combinations shuffled for even distribution
+2026-03-27 12:16:14,684 [INFO] [50822] Split into 2 chunks:
+2026-03-27 12:16:14,684 [INFO] [50822]   Chunk 1: 594,742 combinations
+2026-03-27 12:16:14,684 [INFO] [50822]   Chunk 2: 594,743 combinations
+2026-03-27 12:16:14,684 [INFO] [50822] 
+================================================================================
+2026-03-27 12:16:14,684 [INFO] [50822] STARTING 2 WORKERS - 2026-03-27 12:16:14
+2026-03-27 12:16:14,684 [INFO] [50822] ================================================================================
+
+2026-03-27 12:16:16,212 [INFO] [50823] Worker loaded 764 days of data
+2026-03-27 12:16:16,213 [INFO] [50823] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+2026-03-27 12:16:16,742 [INFO] [50824] Worker loaded 764 days of data
+2026-03-27 12:16:16,744 [INFO] [50824] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+2026-03-27 12:16:45,261 [INFO] [50823] Tested: 1000/594742, Passed: 0
+2026-03-27 12:16:45,833 [INFO] [50824] Tested: 1000/594743, Passed: 0
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+2026-03-27 12:17:14,694 [INFO] [50823] Tested: 2000/594742, Passed: 0
+2026-03-27 12:17:14,798 [INFO] [50824] Tested: 2000/594743, Passed: 0
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/Users/svd/startTwo/optimization_system/core/backtest_bt.py:147: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()

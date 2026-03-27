@@ -1,0 +1,29 @@
+2026-03-27 14:46:33,093 [INFO] ================================================================================
+2026-03-27 14:46:33,094 [INFO] AUTO TICKER MANAGER - 100 TICKERS
+2026-03-27 14:46:33,094 [INFO] ================================================================================
+2026-03-27 14:46:33,115 [INFO] 📊 Available tickers: 100
+2026-03-27 14:46:33,115 [INFO] 📋 Priority order: ['SBER', 'GAZP', 'LKOH', 'NVTK', 'ROSN', 'TATN', 'VTBR', 'PLZL', 'SIBN', 'GMKN']
+2026-03-27 14:46:33,115 [INFO] 
+================================================================================
+2026-03-27 14:46:33,115 [INFO] Iteration 1 - 2026-03-27 14:46:33
+2026-03-27 14:46:33,115 [INFO] ================================================================================
+2026-03-27 14:46:33,189 [INFO] ✅ Completed: 0
+2026-03-27 14:46:33,189 [INFO] 🔄 Running: ['NVTK', 'LKOH', 'ROSN', 'SBER']
+2026-03-27 14:46:33,189 [INFO] 📊 Progress: 0/100 tickers
+2026-03-27 14:46:33,190 [WARNING] ⚠️  NVTK appears dead, removing from running
+2026-03-27 14:46:33,190 [WARNING] ⚠️  LKOH appears dead, removing from running
+2026-03-27 14:46:33,190 [WARNING] ⚠️  ROSN appears dead, removing from running
+2026-03-27 14:46:33,190 [INFO] 🚀 Launching GAZP...
+2026-03-27 14:46:33,199 [INFO] ✅ GAZP started with PID 58247
+2026-03-27 14:46:33,199 [INFO] 🚀 Launching LKOH...
+2026-03-27 14:46:33,209 [INFO] ✅ LKOH started with PID 58248
+2026-03-27 14:46:33,210 [INFO] 🚀 Launching NVTK...
+2026-03-27 14:46:33,219 [INFO] ✅ NVTK started with PID 58249
+2026-03-27 14:46:33,220 [INFO] 
+📈 Current progress:
+2026-03-27 14:46:33,220 [INFO]   SBER: starting...
+2026-03-27 14:46:33,221 [INFO]   GAZP: starting...
+2026-03-27 14:46:33,221 [INFO]   LKOH: 12,000 tested
+2026-03-27 14:46:33,222 [INFO]   NVTK: 12,000 tested
+2026-03-27 14:46:33,222 [INFO] 
+⏳  Waiting 180s...

@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/Users/svd/startTwo/run_parallel_fixed.py", line 29, in <module>
+    from core.optimizer import StrategyOptimizer
+  File "/Users/svd/startTwo/optimization_system/core/__init__.py", line 7, in <module>
+    from .optimizer import StrategyOptimizer
+  File "/Users/svd/startTwo/optimization_system/core/optimizer.py", line 15, in <module>
+    from .backtest_bt import BacktestEngineBT
+  File "/Users/svd/startTwo/optimization_system/core/backtest_bt.py", line 139
+    losses = abs(stats.get('Avg. Loss [%]', 0)) / 100)
+                                                     ^
+SyntaxError: unmatched ')'

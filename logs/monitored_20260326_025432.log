@@ -1,0 +1,9 @@
+2026-03-26 02:54:32,641 [INFO] ================================================================================
+2026-03-26 02:54:32,641 [INFO] STARTWO MONITORED RUN - AUTO RESTART
+2026-03-26 02:54:32,641 [INFO] ================================================================================
+2026-03-26 02:54:32,642 [INFO] Starting parallel run...
+2026-03-26 02:54:32,652 [INFO] Started PID: 85848
+2026-03-26 02:55:03,404 [ERROR] Workers died or stuck! Killing and restarting...
+2026-03-26 02:55:08,406 [WARNING] Process died, restarting #1/10
+2026-03-26 02:55:08,406 [INFO] Starting parallel run...
+2026-03-26 02:55:08,418 [INFO] Started PID: 85860

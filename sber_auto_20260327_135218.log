@@ -1,0 +1,30 @@
+2026-03-27 13:52:19,981 [INFO] [55675] ================================================================================
+2026-03-27 13:52:19,982 [INFO] [55675] SBER OPTIMIZATION - 8 CORES WITH FORK METHOD
+2026-03-27 13:52:19,982 [INFO] [55675] ================================================================================
+2026-03-27 13:52:19,982 [INFO] [55675] Loading config and data...
+2026-03-27 13:52:20,033 [INFO] [55675] Data loaded: 764 days
+2026-03-27 13:52:20,033 [INFO] [55675] Generating combinations...
+2026-03-27 13:52:20,034 [INFO] [55675] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-27 13:52:21,017 [INFO] [55675] Generated 1189485 parameter combinations for SBER
+2026-03-27 13:52:21,018 [INFO] [55675] Total combinations: 1,189,485
+2026-03-27 13:52:21,674 [INFO] [55675] Combinations shuffled for even distribution
+2026-03-27 13:52:21,709 [INFO] [55675] Split into 2 chunks:
+2026-03-27 13:52:21,709 [INFO] [55675]   Chunk 1: 594,742 combinations
+2026-03-27 13:52:21,709 [INFO] [55675]   Chunk 2: 594,743 combinations
+2026-03-27 13:52:21,710 [INFO] [55675] 
+================================================================================
+2026-03-27 13:52:21,710 [INFO] [55675] STARTING 2 WORKERS - 2026-03-27 13:52:21
+2026-03-27 13:52:21,710 [INFO] [55675] ================================================================================
+
+2026-03-27 13:52:23,294 [INFO] [55681] Worker loaded 764 days of data
+2026-03-27 13:52:23,295 [INFO] [55681] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-27 13:52:23,848 [INFO] [55682] Worker loaded 764 days of data
+2026-03-27 13:52:23,849 [INFO] [55682] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-27 13:53:24,059 [INFO] [55681] Tested: 1000/594742, Passed: 0
+2026-03-27 13:53:24,638 [INFO] [55682] Tested: 1000/594743, Passed: 0
+2026-03-27 13:54:24,454 [INFO] [55681] Tested: 2000/594742, Passed: 0
+2026-03-27 13:54:25,162 [INFO] [55682] Tested: 2000/594743, Passed: 0
+2026-03-27 13:55:25,221 [INFO] [55681] Tested: 3000/594742, Passed: 0
+2026-03-27 13:55:26,032 [INFO] [55682] Tested: 3000/594743, Passed: 1
+2026-03-27 13:56:26,251 [INFO] [55681] Tested: 4000/594742, Passed: 0
+2026-03-27 13:56:26,951 [INFO] [55682] Tested: 4000/594743, Passed: 1

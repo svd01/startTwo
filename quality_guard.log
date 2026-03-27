@@ -1,0 +1,1930 @@
+2026-03-26 21:11:24,139 [INFO] ============================================================
+2026-03-26 21:11:24,140 [INFO] QUALITY GUARD - Автономный мониторинг
+2026-03-26 21:11:24,140 [INFO] ============================================================
+2026-03-26 21:11:24,140 [INFO] Quality parameters: {'min_trades': 10, 'min_sharpe': 0.8, 'min_wr': 0.6}
+2026-03-26 21:11:24,140 [INFO] Check interval: 60 seconds
+2026-03-26 21:11:24,140 [INFO] 
+2026-03-26 21:11:24,141 [INFO] 
+[Check 1] 2026-03-26 21:11:24
+2026-03-26 21:11:24,401 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:11:24,401 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:11:24,703 [INFO] Log OK: 2026-03-26 21:11:04,247 [INFO] [7923] Tested: 85000/148685, Passed: 5
+2026-03-26 21:11:25,002 [INFO] Progress: 85000 tested - OK
+2026-03-26 21:11:25,034 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:11:25,034 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:11:25,034 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:11:25,035 [INFO] Quality parameters OK ✓
+2026-03-26 21:11:25,035 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:12:25,037 [INFO] 
+[Check 2] 2026-03-26 21:12:25
+2026-03-26 21:12:25,290 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:12:25,290 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:12:25,591 [INFO] Log OK: 2026-03-26 21:11:04,247 [INFO] [7923] Tested: 85000/148685, Passed: 5
+2026-03-26 21:12:25,890 [INFO] Progress: 85000 tested - OK
+2026-03-26 21:12:25,923 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:12:25,923 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:12:25,923 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:12:25,924 [INFO] Quality parameters OK ✓
+2026-03-26 21:12:25,924 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:13:25,930 [INFO] 
+[Check 3] 2026-03-26 21:13:25
+2026-03-26 21:13:26,179 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:13:26,180 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:13:26,480 [INFO] Log OK: 2026-03-26 21:12:54,161 [INFO] [7923] Tested: 86000/148685, Passed: 5
+2026-03-26 21:13:26,782 [INFO] Progress: 86000 tested - OK
+2026-03-26 21:13:26,814 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:13:26,815 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:13:26,815 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:13:26,815 [INFO] Quality parameters OK ✓
+2026-03-26 21:13:26,816 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:14:26,821 [INFO] 
+[Check 4] 2026-03-26 21:14:26
+2026-03-26 21:14:27,077 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:14:27,078 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:14:27,374 [INFO] Log OK: 2026-03-26 21:14:22,682 [INFO] [7924] Tested: 87000/148685, Passed: 5
+2026-03-26 21:14:27,675 [INFO] Progress: 87000 tested - OK
+2026-03-26 21:14:27,705 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:14:27,706 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:14:27,706 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:14:27,706 [INFO] Quality parameters OK ✓
+2026-03-26 21:14:27,706 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:15:27,708 [INFO] 
+[Check 5] 2026-03-26 21:15:27
+2026-03-26 21:15:27,957 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:15:27,958 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:15:28,249 [INFO] Log OK: 2026-03-26 21:14:39,654 [INFO] [7923] Tested: 87000/148685, Passed: 5
+2026-03-26 21:15:28,554 [INFO] Progress: 87000 tested - OK
+2026-03-26 21:15:28,587 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:15:28,588 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:15:28,588 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:15:28,588 [INFO] Quality parameters OK ✓
+2026-03-26 21:15:28,589 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:16:28,591 [INFO] 
+[Check 6] 2026-03-26 21:16:28
+2026-03-26 21:16:28,876 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:16:28,876 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:16:29,195 [INFO] Log OK: 2026-03-26 21:16:22,514 [INFO] [7923] Tested: 88000/148685, Passed: 6
+2026-03-26 21:16:29,505 [INFO] Progress: 88000 tested - OK
+2026-03-26 21:16:29,544 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:16:29,544 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:16:29,545 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:16:29,545 [INFO] Quality parameters OK ✓
+2026-03-26 21:16:29,545 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:17:29,549 [INFO] 
+[Check 7] 2026-03-26 21:17:29
+2026-03-26 21:17:29,831 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:17:29,832 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:17:30,140 [INFO] Log OK: 2026-03-26 21:16:22,514 [INFO] [7923] Tested: 88000/148685, Passed: 6
+2026-03-26 21:17:30,448 [INFO] Progress: 88000 tested - OK
+2026-03-26 21:17:30,481 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:17:30,481 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:17:30,482 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:17:30,482 [INFO] Quality parameters OK ✓
+2026-03-26 21:17:30,482 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:18:30,492 [INFO] 
+[Check 8] 2026-03-26 21:18:30
+2026-03-26 21:18:30,744 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:18:30,744 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:18:31,056 [INFO] Log OK: 2026-03-26 21:18:10,203 [INFO] [7923] Tested: 89000/148685, Passed: 6
+2026-03-26 21:18:31,365 [INFO] Progress: 89000 tested - OK
+2026-03-26 21:18:31,397 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:18:31,397 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:18:31,398 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:18:31,398 [INFO] Quality parameters OK ✓
+2026-03-26 21:18:31,398 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:19:31,403 [INFO] 
+[Check 9] 2026-03-26 21:19:31
+2026-03-26 21:19:31,665 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:19:31,666 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:19:31,981 [INFO] Log OK: 2026-03-26 21:18:10,203 [INFO] [7923] Tested: 89000/148685, Passed: 6
+2026-03-26 21:19:32,293 [INFO] Progress: 89000 tested - OK
+2026-03-26 21:19:32,322 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:19:32,323 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:19:32,323 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:19:32,323 [INFO] Quality parameters OK ✓
+2026-03-26 21:19:32,324 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:20:32,324 [INFO] 
+[Check 10] 2026-03-26 21:20:32
+2026-03-26 21:20:32,573 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:20:32,573 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:20:32,887 [INFO] Log OK: 2026-03-26 21:19:59,959 [INFO] [7923] Tested: 90000/148685, Passed: 6
+2026-03-26 21:20:33,201 [INFO] Progress: 90000 tested - OK
+2026-03-26 21:20:33,233 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:20:33,233 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:20:33,233 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:20:33,233 [INFO] Quality parameters OK ✓
+2026-03-26 21:20:33,234 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:21:33,243 [INFO] 
+[Check 11] 2026-03-26 21:21:33
+2026-03-26 21:21:33,499 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:21:33,499 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:21:33,823 [INFO] Log OK: 2026-03-26 21:21:30,063 [INFO] [7924] Tested: 91000/148685, Passed: 5
+2026-03-26 21:21:34,136 [INFO] Progress: 91000 tested - OK
+2026-03-26 21:21:34,169 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:21:34,169 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:21:34,169 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:21:34,169 [INFO] Quality parameters OK ✓
+2026-03-26 21:21:34,170 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:22:34,177 [INFO] 
+[Check 12] 2026-03-26 21:22:34
+2026-03-26 21:22:34,430 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:22:34,431 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:22:34,751 [INFO] Log OK: 2026-03-26 21:21:48,619 [INFO] [7923] Tested: 91000/148685, Passed: 6
+2026-03-26 21:22:35,077 [INFO] Progress: 91000 tested - OK
+2026-03-26 21:22:35,108 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:22:35,108 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:22:35,108 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:22:35,108 [INFO] Quality parameters OK ✓
+2026-03-26 21:22:35,109 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:23:35,113 [INFO] 
+[Check 13] 2026-03-26 21:23:35
+2026-03-26 21:23:35,369 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:23:35,370 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:23:35,691 [INFO] Log OK: 2026-03-26 21:23:34,331 [INFO] [7923] Tested: 92000/148685, Passed: 6
+2026-03-26 21:23:36,012 [INFO] Progress: 92000 tested - OK
+2026-03-26 21:23:36,043 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:23:36,044 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:23:36,044 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:23:36,044 [INFO] Quality parameters OK ✓
+2026-03-26 21:23:36,044 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:24:36,048 [INFO] 
+[Check 14] 2026-03-26 21:24:36
+2026-03-26 21:24:36,304 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:24:36,304 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:24:36,627 [INFO] Log OK: 2026-03-26 21:23:34,331 [INFO] [7923] Tested: 92000/148685, Passed: 6
+2026-03-26 21:24:36,948 [INFO] Progress: 92000 tested - OK
+2026-03-26 21:24:36,979 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:24:36,980 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:24:36,980 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:24:36,980 [INFO] Quality parameters OK ✓
+2026-03-26 21:24:36,981 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:25:36,982 [INFO] 
+[Check 15] 2026-03-26 21:25:36
+2026-03-26 21:25:37,238 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:25:37,239 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:25:37,557 [INFO] Log OK: 2026-03-26 21:25:20,890 [INFO] [7923] Tested: 93000/148685, Passed: 6
+2026-03-26 21:25:37,942 [INFO] Progress: 93000 tested - OK
+2026-03-26 21:25:38,127 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:25:38,128 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:25:38,128 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:25:38,128 [INFO] Quality parameters OK ✓
+2026-03-26 21:25:38,128 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:26:38,137 [INFO] 
+[Check 16] 2026-03-26 21:26:38
+2026-03-26 21:26:38,434 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:26:38,452 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:26:38,836 [INFO] Log OK: 2026-03-26 21:25:20,890 [INFO] [7923] Tested: 93000/148685, Passed: 6
+2026-03-26 21:26:39,195 [INFO] Progress: 93000 tested - OK
+2026-03-26 21:26:39,235 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:26:39,236 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:26:39,236 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:26:39,237 [INFO] Quality parameters OK ✓
+2026-03-26 21:26:39,237 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:27:39,238 [INFO] 
+[Check 17] 2026-03-26 21:27:39
+2026-03-26 21:27:39,535 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:27:39,536 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:27:39,865 [INFO] Log OK: 2026-03-26 21:27:29,626 [INFO] [7925] Tested: 94000/148685, Passed: 5
+2026-03-26 21:27:40,227 [INFO] Progress: 94000 tested - OK
+2026-03-26 21:27:40,270 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:27:40,271 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:27:40,271 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:27:40,271 [INFO] Quality parameters OK ✓
+2026-03-26 21:27:40,271 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:28:40,273 [INFO] 
+[Check 18] 2026-03-26 21:28:40
+2026-03-26 21:28:40,543 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:28:40,543 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:28:40,870 [INFO] Log OK: 2026-03-26 21:27:41,875 [INFO] [7923] Tested: 94000/148685, Passed: 7
+2026-03-26 21:28:41,195 [INFO] Progress: 94000 tested - OK
+2026-03-26 21:28:41,230 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:28:41,230 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:28:41,231 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:28:41,231 [INFO] Quality parameters OK ✓
+2026-03-26 21:28:41,231 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:29:41,232 [INFO] 
+[Check 19] 2026-03-26 21:29:41
+2026-03-26 21:29:41,564 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:29:41,564 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:29:41,960 [INFO] Log OK: 2026-03-26 21:29:40,906 [INFO] [7921] Tested: 95000/148685, Passed: 10
+2026-03-26 21:29:42,297 [INFO] Progress: 95000 tested - OK
+2026-03-26 21:29:42,340 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:29:42,340 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:29:42,340 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:29:42,341 [INFO] Quality parameters OK ✓
+2026-03-26 21:29:42,341 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:30:42,342 [INFO] 
+[Check 20] 2026-03-26 21:30:42
+2026-03-26 21:30:42,664 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:30:42,664 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:30:43,055 [INFO] Log OK: 2026-03-26 21:30:12,305 [INFO] [7923] Tested: 95000/148685, Passed: 7
+2026-03-26 21:30:43,428 [INFO] Progress: 95000 tested - OK
+2026-03-26 21:30:43,471 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:30:43,472 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:30:43,472 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:30:43,472 [INFO] Quality parameters OK ✓
+2026-03-26 21:30:43,473 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:31:43,475 [INFO] 
+[Check 21] 2026-03-26 21:31:43
+2026-03-26 21:31:43,756 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:31:43,756 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:31:44,083 [INFO] Log OK: 2026-03-26 21:30:12,305 [INFO] [7923] Tested: 95000/148685, Passed: 7
+2026-03-26 21:31:44,410 [INFO] Progress: 95000 tested - OK
+2026-03-26 21:31:44,448 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:31:44,449 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:31:44,450 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:31:44,450 [INFO] Quality parameters OK ✓
+2026-03-26 21:31:44,450 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:32:44,452 [INFO] 
+[Check 22] 2026-03-26 21:32:44
+2026-03-26 21:32:44,787 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:32:44,788 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:32:45,151 [INFO] Log OK: 2026-03-26 21:32:36,219 [INFO] [7925] Tested: 96000/148685, Passed: 5
+2026-03-26 21:32:45,512 [INFO] Progress: 96000 tested - OK
+2026-03-26 21:32:45,552 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:32:45,553 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:32:45,553 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:32:45,553 [INFO] Quality parameters OK ✓
+2026-03-26 21:32:45,553 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:33:45,556 [INFO] 
+[Check 23] 2026-03-26 21:33:45
+2026-03-26 21:33:45,860 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:33:45,860 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:33:46,189 [INFO] Log OK: 2026-03-26 21:32:46,338 [INFO] [7923] Tested: 96000/148685, Passed: 7
+2026-03-26 21:33:46,520 [INFO] Progress: 96000 tested - OK
+2026-03-26 21:33:46,557 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:33:46,557 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:33:46,557 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:33:46,558 [INFO] Quality parameters OK ✓
+2026-03-26 21:33:46,558 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:34:46,560 [INFO] 
+[Check 24] 2026-03-26 21:34:46
+2026-03-26 21:34:46,865 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:34:46,866 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:34:47,197 [INFO] Log OK: 2026-03-26 21:32:46,338 [INFO] [7923] Tested: 96000/148685, Passed: 7
+2026-03-26 21:34:47,530 [INFO] Progress: 96000 tested - OK
+2026-03-26 21:34:47,568 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:34:47,568 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:34:47,568 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:34:47,569 [INFO] Quality parameters OK ✓
+2026-03-26 21:34:47,569 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:35:47,575 [INFO] 
+[Check 25] 2026-03-26 21:35:47
+2026-03-26 21:35:47,890 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:35:47,891 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:35:48,243 [INFO] Log OK: 2026-03-26 21:35:19,623 [INFO] [7923] Tested: 97000/148685, Passed: 7
+2026-03-26 21:35:48,603 [INFO] Progress: 97000 tested - OK
+2026-03-26 21:35:48,642 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:35:48,642 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:35:48,643 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:35:48,643 [INFO] Quality parameters OK ✓
+2026-03-26 21:35:48,643 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:36:48,648 [INFO] 
+[Check 26] 2026-03-26 21:36:48
+2026-03-26 21:36:48,952 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:36:48,952 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:36:49,304 [INFO] Log OK: 2026-03-26 21:35:19,623 [INFO] [7923] Tested: 97000/148685, Passed: 7
+2026-03-26 21:36:49,652 [INFO] Progress: 97000 tested - OK
+2026-03-26 21:36:49,693 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:36:49,693 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:36:49,694 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:36:49,694 [INFO] Quality parameters OK ✓
+2026-03-26 21:36:49,694 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:37:49,703 [INFO] 
+[Check 27] 2026-03-26 21:37:49
+2026-03-26 21:37:49,985 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:37:49,986 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:37:50,319 [INFO] Log OK: 2026-03-26 21:37:48,545 [INFO] [7923] Tested: 98000/148685, Passed: 7
+2026-03-26 21:37:50,651 [INFO] Progress: 98000 tested - OK
+2026-03-26 21:37:50,688 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:37:50,688 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:37:50,689 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:37:50,689 [INFO] Quality parameters OK ✓
+2026-03-26 21:37:50,689 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:38:50,693 [INFO] 
+[Check 28] 2026-03-26 21:38:50
+2026-03-26 21:38:50,960 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:38:50,962 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:38:51,314 [INFO] Log OK: 2026-03-26 21:37:48,545 [INFO] [7923] Tested: 98000/148685, Passed: 7
+2026-03-26 21:38:51,653 [INFO] Progress: 98000 tested - OK
+2026-03-26 21:38:51,686 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:38:51,686 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:38:51,687 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:38:51,687 [INFO] Quality parameters OK ✓
+2026-03-26 21:38:51,687 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:39:51,690 [INFO] 
+[Check 29] 2026-03-26 21:39:51
+2026-03-26 21:39:52,152 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:39:52,152 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:39:52,610 [INFO] Log OK: 2026-03-26 21:39:47,945 [INFO] [7924] Tested: 99000/148685, Passed: 5
+2026-03-26 21:39:53,008 [INFO] Progress: 99000 tested - OK
+2026-03-26 21:39:53,054 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:39:53,054 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:39:53,055 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:39:53,055 [INFO] Quality parameters OK ✓
+2026-03-26 21:39:53,055 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:40:53,056 [INFO] 
+[Check 30] 2026-03-26 21:40:53
+2026-03-26 21:40:53,420 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:40:53,421 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:40:53,830 [INFO] Log OK: 2026-03-26 21:40:18,597 [INFO] [7923] Tested: 99000/148685, Passed: 7
+2026-03-26 21:40:54,238 [INFO] Progress: 99000 tested - OK
+2026-03-26 21:40:54,277 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:40:54,278 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:40:54,278 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:40:54,279 [INFO] Quality parameters OK ✓
+2026-03-26 21:40:54,279 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:41:54,281 [INFO] 
+[Check 31] 2026-03-26 21:41:54
+2026-03-26 21:41:54,553 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:41:54,554 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:41:54,897 [INFO] Log OK: 2026-03-26 21:40:18,597 [INFO] [7923] Tested: 99000/148685, Passed: 7
+2026-03-26 21:41:55,238 [INFO] Progress: 99000 tested - OK
+2026-03-26 21:41:55,269 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:41:55,270 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:41:55,270 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:41:55,270 [INFO] Quality parameters OK ✓
+2026-03-26 21:41:55,270 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:42:55,273 [INFO] 
+[Check 32] 2026-03-26 21:42:55
+2026-03-26 21:42:55,591 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:42:55,591 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:42:55,949 [INFO] Log OK: 2026-03-26 21:42:31,727 [INFO] [7923] Tested: 100000/148685, Passed: 7
+2026-03-26 21:42:56,290 [INFO] Progress: 100000 tested - OK
+2026-03-26 21:42:56,330 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:42:56,330 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:42:56,331 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:42:56,331 [INFO] Quality parameters OK ✓
+2026-03-26 21:42:56,331 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:43:56,334 [INFO] 
+[Check 33] 2026-03-26 21:43:56
+2026-03-26 21:43:56,661 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:43:56,662 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:43:57,081 [INFO] Log OK: 2026-03-26 21:42:31,727 [INFO] [7923] Tested: 100000/148685, Passed: 7
+2026-03-26 21:43:57,429 [INFO] Progress: 100000 tested - OK
+2026-03-26 21:43:57,467 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:43:57,468 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:43:57,468 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:43:57,468 [INFO] Quality parameters OK ✓
+2026-03-26 21:43:57,468 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:44:57,470 [INFO] 
+[Check 34] 2026-03-26 21:44:57
+2026-03-26 21:44:57,736 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:44:57,737 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:44:58,087 [INFO] Log OK: 2026-03-26 21:44:42,685 [INFO] [7923] Tested: 101000/148685, Passed: 7
+2026-03-26 21:44:58,434 [INFO] Progress: 101000 tested - OK
+2026-03-26 21:44:58,467 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:44:58,467 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:44:58,467 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:44:58,468 [INFO] Quality parameters OK ✓
+2026-03-26 21:44:58,468 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:45:58,469 [INFO] 
+[Check 35] 2026-03-26 21:45:58
+2026-03-26 21:45:58,719 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:45:58,720 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:45:59,068 [INFO] Log OK: 2026-03-26 21:44:42,685 [INFO] [7923] Tested: 101000/148685, Passed: 7
+2026-03-26 21:45:59,426 [INFO] Progress: 101000 tested - OK
+2026-03-26 21:45:59,458 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:45:59,459 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:45:59,459 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:45:59,459 [INFO] Quality parameters OK ✓
+2026-03-26 21:45:59,459 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:46:59,466 [INFO] 
+[Check 36] 2026-03-26 21:46:59
+2026-03-26 21:46:59,735 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:46:59,735 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:47:00,081 [INFO] Log OK: 2026-03-26 21:46:39,210 [INFO] [7923] Tested: 102000/148685, Passed: 7
+2026-03-26 21:47:00,429 [INFO] Progress: 102000 tested - OK
+2026-03-26 21:47:00,466 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:47:00,467 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:47:00,467 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:47:00,467 [INFO] Quality parameters OK ✓
+2026-03-26 21:47:00,467 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:48:00,469 [INFO] 
+[Check 37] 2026-03-26 21:48:00
+2026-03-26 21:48:00,770 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:48:00,771 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:48:01,116 [INFO] Log OK: 2026-03-26 21:46:39,210 [INFO] [7923] Tested: 102000/148685, Passed: 7
+2026-03-26 21:48:01,468 [INFO] Progress: 102000 tested - OK
+2026-03-26 21:48:01,508 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:48:01,509 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:48:01,509 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:48:01,509 [INFO] Quality parameters OK ✓
+2026-03-26 21:48:01,509 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:49:01,513 [INFO] 
+[Check 38] 2026-03-26 21:49:01
+2026-03-26 21:49:01,791 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:49:01,792 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:49:02,141 [INFO] Log OK: 2026-03-26 21:48:51,221 [INFO] [7923] Tested: 103000/148685, Passed: 7
+2026-03-26 21:49:02,491 [INFO] Progress: 103000 tested - OK
+2026-03-26 21:49:02,526 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:49:02,528 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:49:02,528 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:49:02,529 [INFO] Quality parameters OK ✓
+2026-03-26 21:49:02,529 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:50:02,531 [INFO] 
+[Check 39] 2026-03-26 21:50:02
+2026-03-26 21:50:02,843 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:50:02,844 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:50:03,207 [INFO] Log OK: 2026-03-26 21:48:51,221 [INFO] [7923] Tested: 103000/148685, Passed: 7
+2026-03-26 21:50:03,560 [INFO] Progress: 103000 tested - OK
+2026-03-26 21:50:03,605 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:50:03,606 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:50:03,606 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:50:03,606 [INFO] Quality parameters OK ✓
+2026-03-26 21:50:03,607 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:51:03,595 [INFO] 
+[Check 40] 2026-03-26 21:51:03
+2026-03-26 21:51:03,890 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:51:03,891 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:51:04,265 [INFO] Log OK: 2026-03-26 21:50:57,338 [INFO] [7924] Tested: 104000/148685, Passed: 5
+2026-03-26 21:51:04,649 [INFO] Progress: 104000 tested - OK
+2026-03-26 21:51:04,698 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:51:04,699 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:51:04,699 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:51:04,699 [INFO] Quality parameters OK ✓
+2026-03-26 21:51:04,699 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:52:04,681 [INFO] 
+[Check 41] 2026-03-26 21:52:04
+2026-03-26 21:52:05,002 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:52:05,003 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:52:05,376 [INFO] Log OK: 2026-03-26 21:51:23,887 [INFO] [7923] Tested: 104000/148685, Passed: 8
+2026-03-26 21:52:05,743 [INFO] Progress: 104000 tested - OK
+2026-03-26 21:52:05,782 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:52:05,783 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:52:05,783 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:52:05,783 [INFO] Quality parameters OK ✓
+2026-03-26 21:52:05,784 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:53:05,784 [INFO] 
+[Check 42] 2026-03-26 21:53:05
+2026-03-26 21:53:06,079 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:53:06,080 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:53:06,440 [INFO] Log OK: 2026-03-26 21:51:23,887 [INFO] [7923] Tested: 104000/148685, Passed: 8
+2026-03-26 21:53:06,797 [INFO] Progress: 105000 tested - OK
+2026-03-26 21:53:06,838 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:53:06,838 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:53:06,838 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:53:06,838 [INFO] Quality parameters OK ✓
+2026-03-26 21:53:06,839 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:54:06,840 [INFO] 
+[Check 43] 2026-03-26 21:54:06
+2026-03-26 21:54:07,125 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:54:07,126 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:54:07,488 [INFO] Log OK: 2026-03-26 21:53:39,141 [INFO] [7923] Tested: 105000/148685, Passed: 8
+2026-03-26 21:54:07,844 [INFO] Progress: 105000 tested - OK
+2026-03-26 21:54:07,879 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:54:07,880 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:54:07,880 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:54:07,880 [INFO] Quality parameters OK ✓
+2026-03-26 21:54:07,880 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:55:07,882 [INFO] 
+[Check 44] 2026-03-26 21:55:07
+2026-03-26 21:55:08,157 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:55:08,158 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:55:08,530 [INFO] Log OK: 2026-03-26 21:53:39,141 [INFO] [7923] Tested: 105000/148685, Passed: 8
+2026-03-26 21:55:08,892 [INFO] Progress: 105000 tested - OK
+2026-03-26 21:55:08,928 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:55:08,928 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:55:08,929 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:55:08,929 [INFO] Quality parameters OK ✓
+2026-03-26 21:55:08,929 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:56:08,930 [INFO] 
+[Check 45] 2026-03-26 21:56:08
+2026-03-26 21:56:09,278 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:56:09,279 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:56:09,702 [INFO] Log OK: 2026-03-26 21:55:57,938 [INFO] [7923] Tested: 106000/148685, Passed: 8
+2026-03-26 21:56:10,114 [INFO] Progress: 106000 tested - OK
+2026-03-26 21:56:10,157 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:56:10,158 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:56:10,159 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:56:10,159 [INFO] Quality parameters OK ✓
+2026-03-26 21:56:10,159 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:57:10,164 [INFO] 
+[Check 46] 2026-03-26 21:57:10
+2026-03-26 21:57:10,474 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:57:10,475 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:57:10,869 [INFO] Log OK: 2026-03-26 21:55:57,938 [INFO] [7923] Tested: 106000/148685, Passed: 8
+2026-03-26 21:57:11,270 [INFO] Progress: 106000 tested - OK
+2026-03-26 21:57:11,312 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:57:11,312 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:57:11,312 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:57:11,313 [INFO] Quality parameters OK ✓
+2026-03-26 21:57:11,313 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:58:11,316 [INFO] 
+[Check 47] 2026-03-26 21:58:11
+2026-03-26 21:58:11,640 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:58:11,641 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:58:12,011 [INFO] Log OK: 2026-03-26 21:58:07,399 [INFO] [7924] Tested: 107000/148685, Passed: 5
+2026-03-26 21:58:12,378 [INFO] Progress: 107000 tested - OK
+2026-03-26 21:58:12,415 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:58:12,415 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:58:12,416 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:58:12,416 [INFO] Quality parameters OK ✓
+2026-03-26 21:58:12,416 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 21:59:12,418 [INFO] 
+[Check 48] 2026-03-26 21:59:12
+2026-03-26 21:59:12,749 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 21:59:12,749 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 21:59:13,137 [INFO] Log OK: 2026-03-26 21:58:34,150 [INFO] [7923] Tested: 107000/148685, Passed: 8
+2026-03-26 21:59:13,516 [INFO] Progress: 107000 tested - OK
+2026-03-26 21:59:13,559 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 21:59:13,559 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 21:59:13,560 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 21:59:13,560 [INFO] Quality parameters OK ✓
+2026-03-26 21:59:13,560 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:00:13,563 [INFO] 
+[Check 49] 2026-03-26 22:00:13
+2026-03-26 22:00:13,910 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:00:13,911 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:00:14,307 [INFO] Log OK: 2026-03-26 21:58:34,150 [INFO] [7923] Tested: 107000/148685, Passed: 8
+2026-03-26 22:00:14,688 [INFO] Progress: 107000 tested - OK
+2026-03-26 22:00:14,731 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:00:14,731 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:00:14,731 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:00:14,732 [INFO] Quality parameters OK ✓
+2026-03-26 22:00:14,732 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:01:14,733 [INFO] 
+[Check 50] 2026-03-26 22:01:14
+2026-03-26 22:01:15,121 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:01:15,122 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:01:15,621 [INFO] Log OK: 2026-03-26 22:01:01,545 [INFO] [7919] Tested: 108000/148685, Passed: 4
+2026-03-26 22:01:16,105 [INFO] Progress: 108000 tested - OK
+2026-03-26 22:01:16,162 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:01:16,163 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:01:16,163 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:01:16,164 [INFO] Quality parameters OK ✓
+2026-03-26 22:01:16,164 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:02:16,166 [INFO] 
+[Check 51] 2026-03-26 22:02:16
+2026-03-26 22:02:16,472 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:02:16,472 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:02:16,857 [INFO] Log OK: 2026-03-26 22:01:17,060 [INFO] [7923] Tested: 108000/148685, Passed: 8
+2026-03-26 22:02:17,240 [INFO] Progress: 108000 tested - OK
+2026-03-26 22:02:17,272 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:02:17,273 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:02:17,273 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:02:17,273 [INFO] Quality parameters OK ✓
+2026-03-26 22:02:17,273 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:03:17,277 [INFO] 
+[Check 52] 2026-03-26 22:03:17
+2026-03-26 22:03:17,582 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:03:17,583 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:03:17,955 [INFO] Log OK: 2026-03-26 22:03:13,000 [INFO] [7924] Tested: 109000/148685, Passed: 6
+2026-03-26 22:03:18,327 [INFO] Progress: 109000 tested - OK
+2026-03-26 22:03:18,362 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:03:18,362 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:03:18,363 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:03:18,363 [INFO] Quality parameters OK ✓
+2026-03-26 22:03:18,363 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:04:18,368 [INFO] 
+[Check 53] 2026-03-26 22:04:18
+2026-03-26 22:04:18,639 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:04:18,639 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:04:19,010 [INFO] Log OK: 2026-03-26 22:03:39,845 [INFO] [7923] Tested: 109000/148685, Passed: 8
+2026-03-26 22:04:19,379 [INFO] Progress: 109000 tested - OK
+2026-03-26 22:04:19,414 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:04:19,415 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:04:19,415 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:04:19,415 [INFO] Quality parameters OK ✓
+2026-03-26 22:04:19,416 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:05:19,420 [INFO] 
+[Check 54] 2026-03-26 22:05:19
+2026-03-26 22:05:19,684 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:05:19,684 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:05:20,061 [INFO] Log OK: 2026-03-26 22:05:19,038 [INFO] [7922] Tested: 110000/148685, Passed: 10
+2026-03-26 22:05:20,438 [INFO] Progress: 110000 tested - OK
+2026-03-26 22:05:20,472 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:05:20,472 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:05:20,473 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:05:20,473 [INFO] Quality parameters OK ✓
+2026-03-26 22:05:20,473 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:06:20,476 [INFO] 
+[Check 55] 2026-03-26 22:06:20
+2026-03-26 22:06:20,738 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:06:20,738 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:06:21,113 [INFO] Log OK: 2026-03-26 22:05:47,493 [INFO] [7923] Tested: 110000/148685, Passed: 8
+2026-03-26 22:06:21,488 [INFO] Progress: 110000 tested - OK
+2026-03-26 22:06:21,520 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:06:21,520 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:06:21,521 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:06:21,521 [INFO] Quality parameters OK ✓
+2026-03-26 22:06:21,521 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:07:21,523 [INFO] 
+[Check 56] 2026-03-26 22:07:21
+2026-03-26 22:07:21,788 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:07:21,788 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:07:22,169 [INFO] Log OK: 2026-03-26 22:07:21,347 [INFO] [7921] Tested: 111000/148685, Passed: 11
+2026-03-26 22:07:22,543 [INFO] Progress: 111000 tested - OK
+2026-03-26 22:07:22,576 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:07:22,576 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:07:22,577 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:07:22,577 [INFO] Quality parameters OK ✓
+2026-03-26 22:07:22,577 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:08:22,579 [INFO] 
+[Check 57] 2026-03-26 22:08:22
+2026-03-26 22:08:22,846 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:08:22,846 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:08:23,229 [INFO] Log OK: 2026-03-26 22:07:43,393 [INFO] [7923] Tested: 111000/148685, Passed: 8
+2026-03-26 22:08:23,609 [INFO] Progress: 111000 tested - OK
+2026-03-26 22:08:23,641 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:08:23,642 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:08:23,642 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:08:23,642 [INFO] Quality parameters OK ✓
+2026-03-26 22:08:23,643 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:09:23,646 [INFO] 
+[Check 58] 2026-03-26 22:09:23
+2026-03-26 22:09:23,906 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:09:23,907 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:09:24,295 [INFO] Log OK: 2026-03-26 22:09:23,597 [INFO] [7920] Tested: 112000/148685, Passed: 4
+2026-03-26 22:09:24,675 [INFO] Progress: 112000 tested - OK
+2026-03-26 22:09:24,709 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:09:24,710 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:09:24,710 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:09:24,710 [INFO] Quality parameters OK ✓
+2026-03-26 22:09:24,710 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:10:24,711 [INFO] 
+[Check 59] 2026-03-26 22:10:24
+2026-03-26 22:10:24,971 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:10:24,971 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:10:25,349 [INFO] Log OK: 2026-03-26 22:09:40,051 [INFO] [7923] Tested: 112000/148685, Passed: 8
+2026-03-26 22:10:25,730 [INFO] Progress: 112000 tested - OK
+2026-03-26 22:10:25,763 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:10:25,764 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:10:25,764 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:10:25,764 [INFO] Quality parameters OK ✓
+2026-03-26 22:10:25,764 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:11:25,774 [INFO] 
+[Check 60] 2026-03-26 22:11:25
+2026-03-26 22:11:26,030 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:11:26,030 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:11:26,412 [INFO] Log OK: 2026-03-26 22:11:19,799 [INFO] [7920] Tested: 113000/148685, Passed: 4
+2026-03-26 22:11:26,798 [INFO] Progress: 113000 tested - OK
+2026-03-26 22:11:26,830 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:11:26,830 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:11:26,831 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:11:26,831 [INFO] Quality parameters OK ✓
+2026-03-26 22:11:26,831 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:12:26,839 [INFO] 
+[Check 61] 2026-03-26 22:12:26
+2026-03-26 22:12:27,097 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:12:27,097 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:12:27,483 [INFO] Log OK: 2026-03-26 22:11:35,998 [INFO] [7923] Tested: 113000/148685, Passed: 8
+2026-03-26 22:12:27,875 [INFO] Progress: 113000 tested - OK
+2026-03-26 22:12:27,908 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:12:27,908 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:12:27,909 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:12:27,909 [INFO] Quality parameters OK ✓
+2026-03-26 22:12:27,909 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:13:27,911 [INFO] 
+[Check 62] 2026-03-26 22:13:27
+2026-03-26 22:13:28,172 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:13:28,172 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:13:28,565 [INFO] Log OK: 2026-03-26 22:13:23,655 [INFO] [7919] Tested: 114000/148685, Passed: 5
+2026-03-26 22:13:28,953 [INFO] Progress: 114000 tested - OK
+2026-03-26 22:13:28,984 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:13:28,985 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:13:28,985 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:13:28,985 [INFO] Quality parameters OK ✓
+2026-03-26 22:13:28,986 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:14:28,990 [INFO] 
+[Check 63] 2026-03-26 22:14:28
+2026-03-26 22:14:29,246 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:14:29,246 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:14:29,638 [INFO] Log OK: 2026-03-26 22:13:31,425 [INFO] [7923] Tested: 114000/148685, Passed: 8
+2026-03-26 22:14:30,026 [INFO] Progress: 114000 tested - OK
+2026-03-26 22:14:30,060 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:14:30,060 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:14:30,060 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:14:30,060 [INFO] Quality parameters OK ✓
+2026-03-26 22:14:30,061 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:15:30,068 [INFO] 
+[Check 64] 2026-03-26 22:15:30
+2026-03-26 22:15:30,327 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:15:30,327 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:15:30,718 [INFO] Log OK: 2026-03-26 22:15:27,334 [INFO] [7923] Tested: 115000/148685, Passed: 9
+2026-03-26 22:15:31,105 [INFO] Progress: 115000 tested - OK
+2026-03-26 22:15:31,135 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:15:31,136 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:15:31,136 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:15:31,136 [INFO] Quality parameters OK ✓
+2026-03-26 22:15:31,136 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:16:31,146 [INFO] 
+[Check 65] 2026-03-26 22:16:31
+2026-03-26 22:16:31,395 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:16:31,396 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:16:31,786 [INFO] Log OK: 2026-03-26 22:15:27,334 [INFO] [7923] Tested: 115000/148685, Passed: 9
+2026-03-26 22:16:32,178 [INFO] Progress: 115000 tested - OK
+2026-03-26 22:16:32,209 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:16:32,209 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:16:32,210 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:16:32,210 [INFO] Quality parameters OK ✓
+2026-03-26 22:16:32,210 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:17:32,212 [INFO] 
+[Check 66] 2026-03-26 22:17:32
+2026-03-26 22:17:32,476 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:17:32,476 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:17:32,871 [INFO] Log OK: 2026-03-26 22:17:19,631 [INFO] [7923] Tested: 116000/148685, Passed: 9
+2026-03-26 22:17:33,273 [INFO] Progress: 116000 tested - OK
+2026-03-26 22:17:33,313 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:17:33,313 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:17:33,314 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:17:33,314 [INFO] Quality parameters OK ✓
+2026-03-26 22:17:33,314 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:18:33,315 [INFO] 
+[Check 67] 2026-03-26 22:18:33
+2026-03-26 22:18:33,628 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:18:33,629 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:18:34,025 [INFO] Log OK: 2026-03-26 22:17:19,631 [INFO] [7923] Tested: 116000/148685, Passed: 9
+2026-03-26 22:18:34,424 [INFO] Progress: 116000 tested - OK
+2026-03-26 22:18:34,455 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:18:34,456 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:18:34,456 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:18:34,456 [INFO] Quality parameters OK ✓
+2026-03-26 22:18:34,456 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:19:34,459 [INFO] 
+[Check 68] 2026-03-26 22:19:34
+2026-03-26 22:19:34,720 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:19:34,720 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:19:35,140 [INFO] Log OK: 2026-03-26 22:19:11,738 [INFO] [7923] Tested: 117000/148685, Passed: 9
+2026-03-26 22:19:35,536 [INFO] Progress: 117000 tested - OK
+2026-03-26 22:19:35,569 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:19:35,570 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:19:35,570 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:19:35,570 [INFO] Quality parameters OK ✓
+2026-03-26 22:19:35,570 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:20:35,573 [INFO] 
+[Check 69] 2026-03-26 22:20:35
+2026-03-26 22:20:35,834 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:20:35,834 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:20:36,231 [INFO] Log OK: 2026-03-26 22:20:35,263 [INFO] [7922] Tested: 118000/148685, Passed: 10
+2026-03-26 22:20:36,636 [INFO] Progress: 118000 tested - OK
+2026-03-26 22:20:36,669 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:20:36,670 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:20:36,670 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:20:36,670 [INFO] Quality parameters OK ✓
+2026-03-26 22:20:36,670 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:21:36,676 [INFO] 
+[Check 70] 2026-03-26 22:21:36
+2026-03-26 22:21:36,932 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:21:36,933 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:21:37,346 [INFO] Log OK: 2026-03-26 22:21:03,768 [INFO] [7923] Tested: 118000/148685, Passed: 9
+2026-03-26 22:21:37,742 [INFO] Progress: 118000 tested - OK
+2026-03-26 22:21:37,773 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:21:37,774 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:21:37,774 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:21:37,774 [INFO] Quality parameters OK ✓
+2026-03-26 22:21:37,774 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:22:37,779 [INFO] 
+[Check 71] 2026-03-26 22:22:37
+2026-03-26 22:22:38,042 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:22:38,043 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:22:38,450 [INFO] Log OK: 2026-03-26 22:22:34,033 [INFO] [7920] Tested: 119000/148685, Passed: 4
+2026-03-26 22:22:38,848 [INFO] Progress: 119000 tested - OK
+2026-03-26 22:22:38,882 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:22:38,883 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:22:38,883 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:22:38,883 [INFO] Quality parameters OK ✓
+2026-03-26 22:22:38,883 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:23:38,884 [INFO] 
+[Check 72] 2026-03-26 22:23:38
+2026-03-26 22:23:39,131 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:23:39,132 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:23:39,535 [INFO] Log OK: 2026-03-26 22:22:51,010 [INFO] [7923] Tested: 119000/148685, Passed: 9
+2026-03-26 22:23:39,939 [INFO] Progress: 119000 tested - OK
+2026-03-26 22:23:39,969 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:23:39,970 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:23:39,970 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:23:39,970 [INFO] Quality parameters OK ✓
+2026-03-26 22:23:39,970 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:24:39,972 [INFO] 
+[Check 73] 2026-03-26 22:24:39
+2026-03-26 22:24:40,221 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:24:40,222 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:24:40,624 [INFO] Log OK: 2026-03-26 22:24:38,196 [INFO] [7923] Tested: 120000/148685, Passed: 10
+2026-03-26 22:24:41,011 [INFO] Progress: 120000 tested - OK
+2026-03-26 22:24:41,043 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:24:41,044 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:24:41,044 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:24:41,044 [INFO] Quality parameters OK ✓
+2026-03-26 22:24:41,045 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:25:41,049 [INFO] 
+[Check 74] 2026-03-26 22:25:41
+2026-03-26 22:25:41,291 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:25:41,292 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:25:41,701 [INFO] Log OK: 2026-03-26 22:24:38,196 [INFO] [7923] Tested: 120000/148685, Passed: 10
+2026-03-26 22:25:42,105 [INFO] Progress: 120000 tested - OK
+2026-03-26 22:25:42,139 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:25:42,140 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:25:42,140 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:25:42,140 [INFO] Quality parameters OK ✓
+2026-03-26 22:25:42,140 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:26:42,147 [INFO] 
+[Check 75] 2026-03-26 22:26:42
+2026-03-26 22:26:42,399 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:26:42,399 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:26:42,810 [INFO] Log OK: 2026-03-26 22:26:24,179 [INFO] [7923] Tested: 121000/148685, Passed: 10
+2026-03-26 22:26:43,212 [INFO] Progress: 121000 tested - OK
+2026-03-26 22:26:43,244 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:26:43,244 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:26:43,244 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:26:43,245 [INFO] Quality parameters OK ✓
+2026-03-26 22:26:43,245 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:27:43,246 [INFO] 
+[Check 76] 2026-03-26 22:27:43
+2026-03-26 22:27:43,486 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:27:43,487 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:27:43,889 [INFO] Log OK: 2026-03-26 22:27:43,001 [INFO] [7926] Tested: 122000/148690, Passed: 9
+2026-03-26 22:27:44,296 [INFO] Progress: 122000 tested - OK
+2026-03-26 22:27:44,327 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:27:44,328 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:27:44,328 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:27:44,328 [INFO] Quality parameters OK ✓
+2026-03-26 22:27:44,329 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:28:44,332 [INFO] 
+[Check 77] 2026-03-26 22:28:44
+2026-03-26 22:28:44,586 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:28:44,587 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:28:44,995 [INFO] Log OK: 2026-03-26 22:28:07,657 [INFO] [7923] Tested: 122000/148685, Passed: 10
+2026-03-26 22:28:45,380 [INFO] Progress: 122000 tested - OK
+2026-03-26 22:28:45,413 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:28:45,413 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:28:45,414 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:28:45,414 [INFO] Quality parameters OK ✓
+2026-03-26 22:28:45,414 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:29:45,417 [INFO] 
+[Check 78] 2026-03-26 22:29:45
+2026-03-26 22:29:45,671 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:29:45,671 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:29:46,086 [INFO] Log OK: 2026-03-26 22:29:45,975 [INFO] [7925] Tested: 123000/148685, Passed: 7
+2026-03-26 22:29:46,497 [INFO] Progress: 123000 tested - OK
+2026-03-26 22:29:46,529 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:29:46,529 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:29:46,529 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:29:46,530 [INFO] Quality parameters OK ✓
+2026-03-26 22:29:46,530 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:30:46,532 [INFO] 
+[Check 79] 2026-03-26 22:30:46
+2026-03-26 22:30:46,782 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:30:46,783 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:30:47,181 [INFO] Log OK: 2026-03-26 22:29:53,170 [INFO] [7923] Tested: 123000/148685, Passed: 10
+2026-03-26 22:30:47,593 [INFO] Progress: 123000 tested - OK
+2026-03-26 22:30:47,625 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:30:47,626 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:30:47,626 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:30:47,626 [INFO] Quality parameters OK ✓
+2026-03-26 22:30:47,627 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:31:47,632 [INFO] 
+[Check 80] 2026-03-26 22:31:47
+2026-03-26 22:31:47,882 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:31:47,882 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:31:48,297 [INFO] Log OK: 2026-03-26 22:31:46,491 [INFO] [7923] Tested: 124000/148685, Passed: 10
+2026-03-26 22:31:48,713 [INFO] Progress: 124000 tested - OK
+2026-03-26 22:31:48,743 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:31:48,744 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:31:48,744 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:31:48,744 [INFO] Quality parameters OK ✓
+2026-03-26 22:31:48,744 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:32:48,749 [INFO] 
+[Check 81] 2026-03-26 22:32:48
+2026-03-26 22:32:49,010 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:32:49,011 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:32:49,417 [INFO] Log OK: 2026-03-26 22:31:46,491 [INFO] [7923] Tested: 124000/148685, Passed: 10
+2026-03-26 22:32:49,816 [INFO] Progress: 124000 tested - OK
+2026-03-26 22:32:49,847 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:32:49,848 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:32:49,848 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:32:49,848 [INFO] Quality parameters OK ✓
+2026-03-26 22:32:49,848 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:33:49,855 [INFO] 
+[Check 82] 2026-03-26 22:33:49
+2026-03-26 22:33:50,104 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:33:50,105 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:33:50,516 [INFO] Log OK: 2026-03-26 22:33:33,658 [INFO] [7923] Tested: 125000/148685, Passed: 10
+2026-03-26 22:33:50,936 [INFO] Progress: 125000 tested - OK
+2026-03-26 22:33:50,968 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:33:50,968 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:33:50,969 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:33:50,969 [INFO] Quality parameters OK ✓
+2026-03-26 22:33:50,969 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:34:50,970 [INFO] 
+[Check 83] 2026-03-26 22:34:50
+2026-03-26 22:34:51,266 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:34:51,266 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:34:51,679 [INFO] Log OK: 2026-03-26 22:34:49,355 [INFO] [7922] Tested: 126000/148685, Passed: 10
+2026-03-26 22:34:52,098 [INFO] Progress: 126000 tested - OK
+2026-03-26 22:34:52,129 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:34:52,129 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:34:52,130 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:34:52,130 [INFO] Quality parameters OK ✓
+2026-03-26 22:34:52,130 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:35:52,134 [INFO] 
+[Check 84] 2026-03-26 22:35:52
+2026-03-26 22:35:52,390 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:35:52,391 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:35:52,814 [INFO] Log OK: 2026-03-26 22:35:20,131 [INFO] [7923] Tested: 126000/148685, Passed: 10
+2026-03-26 22:35:53,245 [INFO] Progress: 126000 tested - OK
+2026-03-26 22:35:53,277 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:35:53,278 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:35:53,278 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:35:53,278 [INFO] Quality parameters OK ✓
+2026-03-26 22:35:53,278 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:36:53,280 [INFO] 
+[Check 85] 2026-03-26 22:36:53
+2026-03-26 22:36:53,525 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:36:53,525 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:36:53,950 [INFO] Log OK: 2026-03-26 22:36:45,869 [INFO] [7920] Tested: 127000/148685, Passed: 4
+2026-03-26 22:36:54,372 [INFO] Progress: 127000 tested - OK
+2026-03-26 22:36:54,405 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:36:54,405 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:36:54,405 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:36:54,406 [INFO] Quality parameters OK ✓
+2026-03-26 22:36:54,406 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:37:54,411 [INFO] 
+[Check 86] 2026-03-26 22:37:54
+2026-03-26 22:37:54,665 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:37:54,666 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:37:55,106 [INFO] Log OK: 2026-03-26 22:37:05,999 [INFO] [7923] Tested: 127000/148685, Passed: 10
+2026-03-26 22:37:55,536 [INFO] Progress: 127000 tested - OK
+2026-03-26 22:37:55,568 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:37:55,569 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:37:55,569 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:37:55,569 [INFO] Quality parameters OK ✓
+2026-03-26 22:37:55,569 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:38:55,573 [INFO] 
+[Check 87] 2026-03-26 22:38:55
+2026-03-26 22:38:55,970 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:38:55,971 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:38:56,423 [INFO] Log OK: 2026-03-26 22:38:52,267 [INFO] [7923] Tested: 128000/148685, Passed: 10
+2026-03-26 22:38:56,858 [INFO] Progress: 128000 tested - OK
+2026-03-26 22:38:56,889 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:38:56,890 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:38:56,890 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:38:56,890 [INFO] Quality parameters OK ✓
+2026-03-26 22:38:56,890 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:39:56,892 [INFO] 
+[Check 88] 2026-03-26 22:39:56
+2026-03-26 22:39:57,191 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:39:57,191 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:39:57,631 [INFO] Log OK: 2026-03-26 22:38:52,267 [INFO] [7923] Tested: 128000/148685, Passed: 10
+2026-03-26 22:39:58,061 [INFO] Progress: 128000 tested - OK
+2026-03-26 22:39:58,093 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:39:58,094 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:39:58,095 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:39:58,095 [INFO] Quality parameters OK ✓
+2026-03-26 22:39:58,095 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:40:58,100 [INFO] 
+[Check 89] 2026-03-26 22:40:58
+2026-03-26 22:40:58,359 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:40:58,359 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:40:58,795 [INFO] Log OK: 2026-03-26 22:40:49,295 [INFO] [7923] Tested: 129000/148685, Passed: 10
+2026-03-26 22:40:59,229 [INFO] Progress: 129000 tested - OK
+2026-03-26 22:40:59,262 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:40:59,262 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:40:59,262 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:40:59,263 [INFO] Quality parameters OK ✓
+2026-03-26 22:40:59,263 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:41:59,264 [INFO] 
+[Check 90] 2026-03-26 22:41:59
+2026-03-26 22:41:59,517 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:41:59,517 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:41:59,958 [INFO] Log OK: 2026-03-26 22:40:49,295 [INFO] [7923] Tested: 129000/148685, Passed: 10
+2026-03-26 22:42:00,399 [INFO] Progress: 129000 tested - OK
+2026-03-26 22:42:00,431 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:42:00,432 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:42:00,432 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:42:00,432 [INFO] Quality parameters OK ✓
+2026-03-26 22:42:00,433 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:43:00,435 [INFO] 
+[Check 91] 2026-03-26 22:43:00
+2026-03-26 22:43:00,691 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:43:00,691 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:43:01,117 [INFO] Log OK: 2026-03-26 22:42:41,643 [INFO] [7923] Tested: 130000/148685, Passed: 10
+2026-03-26 22:43:01,559 [INFO] Progress: 130000 tested - OK
+2026-03-26 22:43:01,590 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:43:01,591 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:43:01,591 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:43:01,591 [INFO] Quality parameters OK ✓
+2026-03-26 22:43:01,592 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:44:01,596 [INFO] 
+[Check 92] 2026-03-26 22:44:01
+2026-03-26 22:44:01,852 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:44:01,853 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:44:02,294 [INFO] Log OK: 2026-03-26 22:42:41,643 [INFO] [7923] Tested: 130000/148685, Passed: 10
+2026-03-26 22:44:02,738 [INFO] Progress: 130000 tested - OK
+2026-03-26 22:44:02,770 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:44:02,771 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:44:02,771 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:44:02,771 [INFO] Quality parameters OK ✓
+2026-03-26 22:44:02,771 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:45:02,775 [INFO] 
+[Check 93] 2026-03-26 22:45:02
+2026-03-26 22:45:03,030 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:45:03,030 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:45:03,477 [INFO] Log OK: 2026-03-26 22:44:34,518 [INFO] [7923] Tested: 131000/148685, Passed: 10
+2026-03-26 22:45:03,922 [INFO] Progress: 131000 tested - OK
+2026-03-26 22:45:03,957 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:45:03,957 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:45:03,957 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:45:03,958 [INFO] Quality parameters OK ✓
+2026-03-26 22:45:03,958 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:46:03,959 [INFO] 
+[Check 94] 2026-03-26 22:46:03
+2026-03-26 22:46:04,212 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:46:04,212 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:46:04,658 [INFO] Log OK: 2026-03-26 22:46:03,315 [INFO] [7920] Tested: 132000/148685, Passed: 4
+2026-03-26 22:46:05,105 [INFO] Progress: 132000 tested - OK
+2026-03-26 22:46:05,150 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:46:05,150 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:46:05,150 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:46:05,151 [INFO] Quality parameters OK ✓
+2026-03-26 22:46:05,151 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:47:05,157 [INFO] 
+[Check 95] 2026-03-26 22:47:05
+2026-03-26 22:47:05,413 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:47:05,414 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:47:05,859 [INFO] Log OK: 2026-03-26 22:46:26,792 [INFO] [7923] Tested: 132000/148685, Passed: 10
+2026-03-26 22:47:06,295 [INFO] Progress: 132000 tested - OK
+2026-03-26 22:47:06,331 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:47:06,332 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:47:06,332 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:47:06,332 [INFO] Quality parameters OK ✓
+2026-03-26 22:47:06,332 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:48:06,335 [INFO] 
+[Check 96] 2026-03-26 22:48:06
+2026-03-26 22:48:06,591 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:48:06,591 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:48:07,038 [INFO] Log OK: 2026-03-26 22:48:04,811 [INFO] [7919] Tested: 133000/148685, Passed: 5
+2026-03-26 22:48:07,483 [INFO] Progress: 133000 tested - OK
+2026-03-26 22:48:07,517 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:48:07,518 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:48:07,518 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:48:07,518 [INFO] Quality parameters OK ✓
+2026-03-26 22:48:07,518 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:49:07,524 [INFO] 
+[Check 97] 2026-03-26 22:49:07
+2026-03-26 22:49:07,790 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:49:07,791 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:49:08,241 [INFO] Log OK: 2026-03-26 22:48:14,824 [INFO] [7923] Tested: 133000/148685, Passed: 10
+2026-03-26 22:49:08,679 [INFO] Progress: 133000 tested - OK
+2026-03-26 22:49:08,713 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:49:08,714 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:49:08,714 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:49:08,714 [INFO] Quality parameters OK ✓
+2026-03-26 22:49:08,714 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:50:08,718 [INFO] 
+[Check 98] 2026-03-26 22:50:08
+2026-03-26 22:50:08,966 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:50:08,967 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:50:09,414 [INFO] Log OK: 2026-03-26 22:50:08,108 [INFO] [7923] Tested: 134000/148685, Passed: 10
+2026-03-26 22:50:09,874 [INFO] Progress: 134000 tested - OK
+2026-03-26 22:50:09,902 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:50:09,903 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:50:09,903 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:50:09,903 [INFO] Quality parameters OK ✓
+2026-03-26 22:50:09,904 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:51:09,908 [INFO] 
+[Check 99] 2026-03-26 22:51:09
+2026-03-26 22:51:10,156 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:51:10,157 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:51:10,604 [INFO] Log OK: 2026-03-26 22:50:08,108 [INFO] [7923] Tested: 134000/148685, Passed: 10
+2026-03-26 22:51:11,057 [INFO] Progress: 134000 tested - OK
+2026-03-26 22:51:11,090 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:51:11,091 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:51:11,091 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:51:11,091 [INFO] Quality parameters OK ✓
+2026-03-26 22:51:11,091 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:52:11,092 [INFO] 
+[Check 100] 2026-03-26 22:52:11
+2026-03-26 22:52:11,342 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:52:11,342 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:52:11,792 [INFO] Log OK: 2026-03-26 22:51:58,515 [INFO] [7923] Tested: 135000/148685, Passed: 10
+2026-03-26 22:52:12,244 [INFO] Progress: 135000 tested - OK
+2026-03-26 22:52:12,275 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:52:12,276 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:52:12,276 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:52:12,276 [INFO] Quality parameters OK ✓
+2026-03-26 22:52:12,277 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:53:12,279 [INFO] 
+[Check 101] 2026-03-26 22:53:12
+2026-03-26 22:53:12,536 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:53:12,537 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:53:12,987 [INFO] Log OK: 2026-03-26 22:51:58,515 [INFO] [7923] Tested: 135000/148685, Passed: 10
+2026-03-26 22:53:13,445 [INFO] Progress: 135000 tested - OK
+2026-03-26 22:53:13,476 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:53:13,477 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:53:13,477 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:53:13,477 [INFO] Quality parameters OK ✓
+2026-03-26 22:53:13,477 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:54:13,478 [INFO] 
+[Check 102] 2026-03-26 22:54:13
+2026-03-26 22:54:13,738 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:54:13,738 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:54:14,204 [INFO] Log OK: 2026-03-26 22:53:53,926 [INFO] [7923] Tested: 136000/148685, Passed: 10
+2026-03-26 22:54:14,664 [INFO] Progress: 136000 tested - OK
+2026-03-26 22:54:14,699 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:54:14,700 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:54:14,700 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:54:14,700 [INFO] Quality parameters OK ✓
+2026-03-26 22:54:14,701 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:55:14,704 [INFO] 
+[Check 103] 2026-03-26 22:55:14
+2026-03-26 22:55:14,962 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:55:14,962 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:55:15,425 [INFO] Log OK: 2026-03-26 22:55:15,179 [INFO] [7921] Tested: 137000/148685, Passed: 13
+2026-03-26 22:55:15,883 [INFO] Progress: 137000 tested - OK
+2026-03-26 22:55:15,916 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:55:15,916 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:55:15,916 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:55:15,917 [INFO] Quality parameters OK ✓
+2026-03-26 22:55:15,917 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:56:15,918 [INFO] 
+[Check 104] 2026-03-26 22:56:15
+2026-03-26 22:56:16,191 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:56:16,192 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:56:16,652 [INFO] Log OK: 2026-03-26 22:55:47,589 [INFO] [7923] Tested: 137000/148685, Passed: 10
+2026-03-26 22:56:17,112 [INFO] Progress: 137000 tested - OK
+2026-03-26 22:56:17,144 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:56:17,145 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:56:17,145 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:56:17,145 [INFO] Quality parameters OK ✓
+2026-03-26 22:56:17,145 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:57:17,153 [INFO] 
+[Check 105] 2026-03-26 22:57:17
+2026-03-26 22:57:17,425 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:57:17,426 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:57:17,894 [INFO] Log OK: 2026-03-26 22:57:17,802 [INFO] [7920] Tested: 138000/148685, Passed: 4
+2026-03-26 22:57:18,361 [INFO] Progress: 138000 tested - OK
+2026-03-26 22:57:18,394 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:57:18,395 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:57:18,395 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:57:18,395 [INFO] Quality parameters OK ✓
+2026-03-26 22:57:18,396 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:58:18,400 [INFO] 
+[Check 106] 2026-03-26 22:58:18
+2026-03-26 22:58:18,682 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:58:18,683 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:58:19,159 [INFO] Log OK: 2026-03-26 22:57:44,096 [INFO] [7923] Tested: 138000/148685, Passed: 11
+2026-03-26 22:58:19,622 [INFO] Progress: 138000 tested - OK
+2026-03-26 22:58:19,662 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:58:19,663 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:58:19,663 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:58:19,663 [INFO] Quality parameters OK ✓
+2026-03-26 22:58:19,664 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 22:59:19,665 [INFO] 
+[Check 107] 2026-03-26 22:59:19
+2026-03-26 22:59:19,921 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 22:59:19,921 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 22:59:20,368 [INFO] Log OK: 2026-03-26 22:59:15,996 [INFO] [7925] Tested: 139000/148685, Passed: 8
+2026-03-26 22:59:20,830 [INFO] Progress: 139000 tested - OK
+2026-03-26 22:59:20,861 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 22:59:20,862 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 22:59:20,862 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 22:59:20,862 [INFO] Quality parameters OK ✓
+2026-03-26 22:59:20,863 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:00:20,863 [INFO] 
+[Check 108] 2026-03-26 23:00:20
+2026-03-26 23:00:21,148 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:00:21,148 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:00:21,604 [INFO] Log OK: 2026-03-26 22:59:34,802 [INFO] [7923] Tested: 139000/148685, Passed: 11
+2026-03-26 23:00:22,078 [INFO] Progress: 139000 tested - OK
+2026-03-26 23:00:22,110 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:00:22,111 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:00:22,111 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:00:22,111 [INFO] Quality parameters OK ✓
+2026-03-26 23:00:22,111 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:01:22,114 [INFO] 
+[Check 109] 2026-03-26 23:01:22
+2026-03-26 23:01:22,377 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:01:22,377 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:01:22,861 [INFO] Log OK: 2026-03-26 23:01:12,422 [INFO] [7919] Tested: 140000/148685, Passed: 6
+2026-03-26 23:01:23,330 [INFO] Progress: 140000 tested - OK
+2026-03-26 23:01:23,362 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:01:23,362 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:01:23,363 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:01:23,363 [INFO] Quality parameters OK ✓
+2026-03-26 23:01:23,363 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:02:23,364 [INFO] 
+[Check 110] 2026-03-26 23:02:23
+2026-03-26 23:02:23,620 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:02:23,621 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:02:24,091 [INFO] Log OK: 2026-03-26 23:01:27,115 [INFO] [7923] Tested: 140000/148685, Passed: 11
+2026-03-26 23:02:24,559 [INFO] Progress: 140000 tested - OK
+2026-03-26 23:02:24,593 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:02:24,593 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:02:24,593 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:02:24,593 [INFO] Quality parameters OK ✓
+2026-03-26 23:02:24,594 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:03:24,597 [INFO] 
+[Check 111] 2026-03-26 23:03:24
+2026-03-26 23:03:24,855 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:03:24,855 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:03:25,325 [INFO] Log OK: 2026-03-26 23:03:23,115 [INFO] [7923] Tested: 141000/148685, Passed: 11
+2026-03-26 23:03:25,787 [INFO] Progress: 141000 tested - OK
+2026-03-26 23:03:25,819 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:03:25,819 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:03:25,819 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:03:25,819 [INFO] Quality parameters OK ✓
+2026-03-26 23:03:25,820 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:04:25,821 [INFO] 
+[Check 112] 2026-03-26 23:04:25
+2026-03-26 23:04:26,080 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:04:26,080 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:04:26,562 [INFO] Log OK: 2026-03-26 23:03:23,115 [INFO] [7923] Tested: 141000/148685, Passed: 11
+2026-03-26 23:04:27,076 [INFO] Progress: 141000 tested - OK
+2026-03-26 23:04:27,110 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:04:27,111 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:04:27,111 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:04:27,111 [INFO] Quality parameters OK ✓
+2026-03-26 23:04:27,112 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:05:27,117 [INFO] 
+[Check 113] 2026-03-26 23:05:27
+2026-03-26 23:05:27,369 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:05:27,369 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:05:27,835 [INFO] Log OK: 2026-03-26 23:05:10,671 [INFO] [7923] Tested: 142000/148685, Passed: 11
+2026-03-26 23:05:28,307 [INFO] Progress: 142000 tested - OK
+2026-03-26 23:05:28,338 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:05:28,339 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:05:28,339 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:05:28,339 [INFO] Quality parameters OK ✓
+2026-03-26 23:05:28,339 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:06:28,344 [INFO] 
+[Check 114] 2026-03-26 23:06:28
+2026-03-26 23:06:28,610 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:06:28,610 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:06:29,082 [INFO] Log OK: 2026-03-26 23:06:26,752 [INFO] [7924] Tested: 143000/148685, Passed: 7
+2026-03-26 23:06:29,623 [INFO] Progress: 143000 tested - OK
+2026-03-26 23:06:29,663 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:06:29,664 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:06:29,664 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:06:29,664 [INFO] Quality parameters OK ✓
+2026-03-26 23:06:29,665 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:07:29,667 [INFO] 
+[Check 115] 2026-03-26 23:07:29
+2026-03-26 23:07:29,934 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:07:29,935 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:07:30,407 [INFO] Log OK: 2026-03-26 23:06:57,671 [INFO] [7923] Tested: 143000/148685, Passed: 11
+2026-03-26 23:07:30,880 [INFO] Progress: 143000 tested - OK
+2026-03-26 23:07:30,912 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:07:30,912 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:07:30,912 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:07:30,913 [INFO] Quality parameters OK ✓
+2026-03-26 23:07:30,913 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:08:30,917 [INFO] 
+[Check 116] 2026-03-26 23:08:30
+2026-03-26 23:08:31,180 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:08:31,180 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:08:31,665 [INFO] Log OK: 2026-03-26 23:08:28,293 [INFO] [7925] Tested: 144000/148685, Passed: 8
+2026-03-26 23:08:32,144 [INFO] Progress: 144000 tested - OK
+2026-03-26 23:08:32,174 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:08:32,175 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:08:32,175 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:08:32,175 [INFO] Quality parameters OK ✓
+2026-03-26 23:08:32,175 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:09:32,181 [INFO] 
+[Check 117] 2026-03-26 23:09:32
+2026-03-26 23:09:32,434 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:09:32,435 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:09:32,905 [INFO] Log OK: 2026-03-26 23:08:49,497 [INFO] [7923] Tested: 144000/148685, Passed: 12
+2026-03-26 23:09:33,383 [INFO] Progress: 144000 tested - OK
+2026-03-26 23:09:33,413 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:09:33,414 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:09:33,414 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:09:33,414 [INFO] Quality parameters OK ✓
+2026-03-26 23:09:33,415 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:10:33,418 [INFO] 
+[Check 118] 2026-03-26 23:10:33
+2026-03-26 23:10:33,702 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:10:33,703 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:10:34,200 [INFO] Log OK: 2026-03-26 23:10:24,430 [INFO] [7919] Tested: 145000/148685, Passed: 6
+2026-03-26 23:10:34,687 [INFO] Progress: 145000 tested - OK
+2026-03-26 23:10:34,719 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:10:34,719 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:10:34,719 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:10:34,720 [INFO] Quality parameters OK ✓
+2026-03-26 23:10:34,720 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:16:25,653 [INFO] ============================================================
+2026-03-26 23:16:25,654 [INFO] QUALITY GUARD - Автономный мониторинг
+2026-03-26 23:16:25,654 [INFO] ============================================================
+2026-03-26 23:16:25,654 [INFO] Quality parameters: {'min_trades': 10, 'min_sharpe': 0.8, 'min_wr': 0.6}
+2026-03-26 23:16:25,654 [INFO] Check interval: 60 seconds
+2026-03-26 23:16:25,654 [INFO] 
+2026-03-26 23:16:25,654 [INFO] 
+[Check 1] 2026-03-26 23:16:25
+2026-03-26 23:16:25,800 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:16:25,800 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:16:25,828 [INFO] Log OK: 2026-03-26 23:16:08,529 [INFO] [19086] Tested: 1000/148690, Passed: 0
+2026-03-26 23:16:25,852 [INFO] Progress: 1000 tested - OK
+2026-03-26 23:16:25,875 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:16:25,875 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:16:25,875 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:16:25,875 [INFO] Quality parameters OK ✓
+2026-03-26 23:16:25,876 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:17:25,877 [INFO] 
+[Check 2] 2026-03-26 23:17:25
+2026-03-26 23:17:26,026 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:17:26,026 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:17:26,051 [INFO] Log OK: 2026-03-26 23:17:11,687 [INFO] [19083] Tested: 2000/148685, Passed: 0
+2026-03-26 23:17:26,074 [INFO] Progress: 2000 tested - OK
+2026-03-26 23:17:26,093 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:17:26,093 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:17:26,093 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:17:26,093 [INFO] Quality parameters OK ✓
+2026-03-26 23:17:26,093 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:18:26,095 [INFO] 
+[Check 3] 2026-03-26 23:18:26
+2026-03-26 23:18:26,244 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:18:26,244 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:18:26,268 [INFO] Log OK: 2026-03-26 23:18:15,204 [INFO] [19083] Tested: 3000/148685, Passed: 0
+2026-03-26 23:18:26,291 [INFO] Progress: 3000 tested - OK
+2026-03-26 23:18:26,309 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:18:26,310 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:18:26,310 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:18:26,310 [INFO] Quality parameters OK ✓
+2026-03-26 23:18:26,310 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:19:26,314 [INFO] 
+[Check 4] 2026-03-26 23:19:26
+2026-03-26 23:19:26,441 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:19:26,442 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:19:26,467 [INFO] Log OK: 2026-03-26 23:19:20,309 [INFO] [19083] Tested: 4000/148685, Passed: 0
+2026-03-26 23:19:26,493 [INFO] Progress: 4000 tested - OK
+2026-03-26 23:19:26,513 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:19:26,513 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:19:26,514 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:19:26,514 [INFO] Quality parameters OK ✓
+2026-03-26 23:19:26,514 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:20:26,517 [INFO] 
+[Check 5] 2026-03-26 23:20:26
+2026-03-26 23:20:26,659 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:20:26,659 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:20:26,686 [INFO] Log OK: 2026-03-26 23:20:25,752 [INFO] [19083] Tested: 5000/148685, Passed: 0
+2026-03-26 23:20:26,713 [INFO] Progress: 5000 tested - OK
+2026-03-26 23:20:26,731 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:20:26,732 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:20:26,732 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:20:26,732 [INFO] Quality parameters OK ✓
+2026-03-26 23:20:26,732 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:21:26,735 [INFO] 
+[Check 6] 2026-03-26 23:21:26
+2026-03-26 23:21:26,874 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:21:26,874 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:21:26,904 [INFO] Log OK: 2026-03-26 23:20:25,752 [INFO] [19083] Tested: 5000/148685, Passed: 0
+2026-03-26 23:21:26,935 [INFO] Progress: 5000 tested - OK
+2026-03-26 23:21:26,954 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:21:26,954 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:21:26,955 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:21:26,955 [INFO] Quality parameters OK ✓
+2026-03-26 23:21:26,955 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:22:26,958 [INFO] 
+[Check 7] 2026-03-26 23:22:26
+2026-03-26 23:22:27,084 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:22:27,084 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:22:27,123 [INFO] Log OK: 2026-03-26 23:21:32,630 [INFO] [19083] Tested: 6000/148685, Passed: 0
+2026-03-26 23:22:27,154 [INFO] Progress: 6000 tested - OK
+2026-03-26 23:22:27,172 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:22:27,173 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:22:27,173 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:22:27,173 [INFO] Quality parameters OK ✓
+2026-03-26 23:22:27,173 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:23:27,177 [INFO] 
+[Check 8] 2026-03-26 23:23:27
+2026-03-26 23:23:27,309 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:23:27,310 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:23:27,342 [INFO] Log OK: 2026-03-26 23:22:42,049 [INFO] [19083] Tested: 7000/148685, Passed: 0
+2026-03-26 23:23:27,376 [INFO] Progress: 7000 tested - OK
+2026-03-26 23:23:27,395 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:23:27,395 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:23:27,395 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:23:27,395 [INFO] Quality parameters OK ✓
+2026-03-26 23:23:27,395 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:24:27,397 [INFO] 
+[Check 9] 2026-03-26 23:24:27
+2026-03-26 23:24:27,526 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:24:27,526 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:24:27,565 [INFO] Log OK: 2026-03-26 23:23:48,029 [INFO] [19083] Tested: 8000/148685, Passed: 0
+2026-03-26 23:24:27,599 [INFO] Progress: 8000 tested - OK
+2026-03-26 23:24:27,617 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:24:27,617 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:24:27,617 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:24:27,618 [INFO] Quality parameters OK ✓
+2026-03-26 23:24:27,618 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:25:27,620 [INFO] 
+[Check 10] 2026-03-26 23:25:27
+2026-03-26 23:25:27,789 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:25:27,789 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:25:27,836 [INFO] Log OK: 2026-03-26 23:24:53,521 [INFO] [19079] Tested: 9000/148685, Passed: 1
+2026-03-26 23:25:27,873 [INFO] Progress: 9000 tested - OK
+2026-03-26 23:25:27,892 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:25:27,892 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:25:27,892 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:25:27,892 [INFO] Quality parameters OK ✓
+2026-03-26 23:25:27,893 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:26:27,898 [INFO] 
+[Check 11] 2026-03-26 23:26:27
+2026-03-26 23:26:28,021 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:26:28,022 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:26:28,059 [INFO] Log OK: 2026-03-26 23:25:58,884 [INFO] [19083] Tested: 10000/148685, Passed: 1
+2026-03-26 23:26:28,096 [INFO] Progress: 10000 tested - OK
+2026-03-26 23:26:28,114 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:26:28,114 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:26:28,115 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:26:28,115 [INFO] Quality parameters OK ✓
+2026-03-26 23:26:28,115 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:27:28,116 [INFO] 
+[Check 12] 2026-03-26 23:27:28
+2026-03-26 23:27:28,243 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:27:28,243 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:27:28,284 [INFO] Log OK: 2026-03-26 23:27:03,564 [INFO] [19086] Tested: 11000/148690, Passed: 0
+2026-03-26 23:27:28,325 [INFO] Progress: 11000 tested - OK
+2026-03-26 23:27:28,345 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:27:28,345 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:27:28,345 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:27:28,345 [INFO] Quality parameters OK ✓
+2026-03-26 23:27:28,346 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:28:28,350 [INFO] 
+[Check 13] 2026-03-26 23:28:28
+2026-03-26 23:28:28,473 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:28:28,473 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:28:28,517 [INFO] Log OK: 2026-03-26 23:28:10,423 [INFO] [19086] Tested: 12000/148690, Passed: 0
+2026-03-26 23:28:28,561 [INFO] Progress: 12000 tested - OK
+2026-03-26 23:28:28,580 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:28:28,580 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:28:28,580 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:28:28,581 [INFO] Quality parameters OK ✓
+2026-03-26 23:28:28,581 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:29:28,584 [INFO] 
+[Check 14] 2026-03-26 23:29:28
+2026-03-26 23:29:28,717 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:29:28,717 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:29:28,761 [INFO] Log OK: 2026-03-26 23:29:19,666 [INFO] [19083] Tested: 13000/148685, Passed: 1
+2026-03-26 23:29:28,805 [INFO] Progress: 13000 tested - OK
+2026-03-26 23:29:28,825 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:29:28,826 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:29:28,826 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:29:28,826 [INFO] Quality parameters OK ✓
+2026-03-26 23:29:28,826 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:30:28,828 [INFO] 
+[Check 15] 2026-03-26 23:30:28
+2026-03-26 23:30:28,965 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:30:28,965 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:30:29,011 [INFO] Log OK: 2026-03-26 23:30:25,113 [INFO] [19086] Tested: 14000/148690, Passed: 0
+2026-03-26 23:30:29,057 [INFO] Progress: 14000 tested - OK
+2026-03-26 23:30:29,076 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:30:29,077 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:30:29,077 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:30:29,077 [INFO] Quality parameters OK ✓
+2026-03-26 23:30:29,077 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:31:29,079 [INFO] 
+[Check 16] 2026-03-26 23:31:29
+2026-03-26 23:31:29,205 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:31:29,205 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:31:29,252 [INFO] Log OK: 2026-03-26 23:31:27,835 [INFO] [19079] Tested: 15000/148685, Passed: 1
+2026-03-26 23:31:29,298 [INFO] Progress: 15000 tested - OK
+2026-03-26 23:31:29,316 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:31:29,316 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:31:29,316 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:31:29,316 [INFO] Quality parameters OK ✓
+2026-03-26 23:31:29,316 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:32:29,319 [INFO] 
+[Check 17] 2026-03-26 23:32:29
+2026-03-26 23:32:29,450 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:32:29,450 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:32:29,498 [INFO] Log OK: 2026-03-26 23:32:29,349 [INFO] [19085] Tested: 16000/148685, Passed: 2
+2026-03-26 23:32:29,546 [INFO] Progress: 16000 tested - OK
+2026-03-26 23:32:29,565 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:32:29,565 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:32:29,565 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:32:29,566 [INFO] Quality parameters OK ✓
+2026-03-26 23:32:29,566 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:33:29,567 [INFO] 
+[Check 18] 2026-03-26 23:33:29
+2026-03-26 23:33:29,700 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:33:29,701 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:33:29,750 [INFO] Log OK: 2026-03-26 23:32:30,875 [INFO] [19079] Tested: 16000/148685, Passed: 1
+2026-03-26 23:33:29,799 [INFO] Progress: 16000 tested - OK
+2026-03-26 23:33:29,818 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:33:29,818 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:33:29,818 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:33:29,818 [INFO] Quality parameters OK ✓
+2026-03-26 23:33:29,818 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:34:29,823 [INFO] 
+[Check 19] 2026-03-26 23:34:29
+2026-03-26 23:34:29,956 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:34:29,956 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:34:30,008 [INFO] Log OK: 2026-03-26 23:33:33,408 [INFO] [19079] Tested: 17000/148685, Passed: 2
+2026-03-26 23:34:30,065 [INFO] Progress: 17000 tested - OK
+2026-03-26 23:34:30,084 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:34:30,084 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:34:30,084 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:34:30,084 [INFO] Quality parameters OK ✓
+2026-03-26 23:34:30,085 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:35:30,073 [INFO] 
+[Check 20] 2026-03-26 23:35:30
+2026-03-26 23:35:30,195 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:35:30,195 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:35:30,248 [INFO] Log OK: 2026-03-26 23:34:35,926 [INFO] [19079] Tested: 18000/148685, Passed: 2
+2026-03-26 23:35:30,301 [INFO] Progress: 18000 tested - OK
+2026-03-26 23:35:30,319 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:35:30,319 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:35:30,319 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:35:30,319 [INFO] Quality parameters OK ✓
+2026-03-26 23:35:30,319 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:36:30,322 [INFO] 
+[Check 21] 2026-03-26 23:36:30
+2026-03-26 23:36:30,471 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:36:30,471 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:36:30,526 [INFO] Log OK: 2026-03-26 23:35:37,946 [INFO] [19086] Tested: 19000/148690, Passed: 0
+2026-03-26 23:36:30,584 [INFO] Progress: 19000 tested - OK
+2026-03-26 23:36:30,604 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:36:30,604 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:36:30,604 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:36:30,605 [INFO] Quality parameters OK ✓
+2026-03-26 23:36:30,605 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:37:30,606 [INFO] 
+[Check 22] 2026-03-26 23:37:30
+2026-03-26 23:37:30,731 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:37:30,732 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:37:30,791 [INFO] Log OK: 2026-03-26 23:36:41,190 [INFO] [19086] Tested: 20000/148690, Passed: 0
+2026-03-26 23:37:30,849 [INFO] Progress: 20000 tested - OK
+2026-03-26 23:37:30,867 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:37:30,868 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:37:30,868 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:37:30,868 [INFO] Quality parameters OK ✓
+2026-03-26 23:37:30,868 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:38:30,874 [INFO] 
+[Check 23] 2026-03-26 23:38:30
+2026-03-26 23:38:31,005 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:38:31,005 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:38:31,065 [INFO] Log OK: 2026-03-26 23:37:43,365 [INFO] [19086] Tested: 21000/148690, Passed: 0
+2026-03-26 23:38:31,127 [INFO] Progress: 21000 tested - OK
+2026-03-26 23:38:31,145 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:38:31,146 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:38:31,146 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:38:31,146 [INFO] Quality parameters OK ✓
+2026-03-26 23:38:31,146 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:39:31,151 [INFO] 
+[Check 24] 2026-03-26 23:39:31
+2026-03-26 23:39:31,289 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:39:31,289 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:39:31,355 [INFO] Log OK: 2026-03-26 23:38:45,851 [INFO] [19086] Tested: 22000/148690, Passed: 0
+2026-03-26 23:39:31,416 [INFO] Progress: 22000 tested - OK
+2026-03-26 23:39:31,436 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:39:31,437 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:39:31,437 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:39:31,437 [INFO] Quality parameters OK ✓
+2026-03-26 23:39:31,437 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:40:31,438 [INFO] 
+[Check 25] 2026-03-26 23:40:31
+2026-03-26 23:40:31,574 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:40:31,574 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:40:31,637 [INFO] Log OK: 2026-03-26 23:39:50,174 [INFO] [19086] Tested: 23000/148690, Passed: 0
+2026-03-26 23:40:31,711 [INFO] Progress: 23000 tested - OK
+2026-03-26 23:40:31,730 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:40:31,731 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:40:31,731 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:40:31,731 [INFO] Quality parameters OK ✓
+2026-03-26 23:40:31,731 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:41:31,737 [INFO] 
+[Check 26] 2026-03-26 23:41:31
+2026-03-26 23:41:31,869 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:41:31,869 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:41:31,932 [INFO] Log OK: 2026-03-26 23:40:53,644 [INFO] [19086] Tested: 24000/148690, Passed: 0
+2026-03-26 23:41:31,996 [INFO] Progress: 24000 tested - OK
+2026-03-26 23:41:32,015 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:41:32,016 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:41:32,016 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:41:32,016 [INFO] Quality parameters OK ✓
+2026-03-26 23:41:32,016 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:42:32,020 [INFO] 
+[Check 27] 2026-03-26 23:42:32
+2026-03-26 23:42:32,157 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:42:32,157 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:42:32,228 [INFO] Log OK: 2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-26 23:42:32,300 [INFO] Progress: 25000 tested - OK
+2026-03-26 23:42:32,322 [WARNING] Could not verify min_trades: could not convert string to float: '10       # Статистически значимо'
+2026-03-26 23:42:32,322 [WARNING] Could not verify min_sharpe: could not convert string to float: '0.8      # Хороший Sharpe (снижен с 1.0)'
+2026-03-26 23:42:32,322 [WARNING] Could not verify min_wr: could not convert string to float: '0.60         # 60% Win Rate - 60% прибыльных сделок'
+2026-03-26 23:42:32,322 [INFO] Quality parameters OK ✓
+2026-03-26 23:42:32,322 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:43:32,324 [INFO] 
+[Check 28] 2026-03-26 23:43:32
+2026-03-26 23:43:32,450 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:43:32,450 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:43:32,519 [INFO] Log OK: 2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-26 23:43:32,586 [INFO] Progress: 25000 tested - OK
+2026-03-26 23:43:32,604 [WARNING] Could not verify min_trades: could not convert string to float: '20              # Повышен с 10'
+2026-03-26 23:43:32,604 [WARNING] Could not verify min_sharpe: could not convert string to float: '1.0             # Повышен с 0.8'
+2026-03-26 23:43:32,604 [WARNING] Could not verify min_wr: could not convert string to float: '0.60                # 60% Win Rate'
+2026-03-26 23:43:32,604 [INFO] Quality parameters OK ✓
+2026-03-26 23:43:32,605 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:44:32,608 [INFO] 
+[Check 29] 2026-03-26 23:44:32
+2026-03-26 23:44:32,746 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:44:32,746 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:44:32,812 [INFO] Log OK: 2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-26 23:44:32,881 [INFO] Progress: 25000 tested - OK
+2026-03-26 23:44:32,902 [WARNING] Could not verify min_trades: could not convert string to float: '20              # Повышен с 10'
+2026-03-26 23:44:32,902 [WARNING] Could not verify min_sharpe: could not convert string to float: '1.0             # Повышен с 0.8'
+2026-03-26 23:44:32,902 [WARNING] Could not verify min_wr: could not convert string to float: '0.60                # 60% Win Rate'
+2026-03-26 23:44:32,902 [INFO] Quality parameters OK ✓
+2026-03-26 23:44:32,902 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:45:32,906 [INFO] 
+[Check 30] 2026-03-26 23:45:32
+2026-03-26 23:45:33,031 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:45:33,032 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:45:33,097 [INFO] Log OK: 2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-26 23:45:33,163 [INFO] Progress: 25000 tested - OK
+2026-03-26 23:45:33,181 [WARNING] Could not verify min_trades: could not convert string to float: '20              # Повышен с 10'
+2026-03-26 23:45:33,181 [WARNING] Could not verify min_sharpe: could not convert string to float: '1.0             # Повышен с 0.8'
+2026-03-26 23:45:33,181 [WARNING] Could not verify min_wr: could not convert string to float: '0.60                # 60% Win Rate'
+2026-03-26 23:45:33,181 [INFO] Quality parameters OK ✓
+2026-03-26 23:45:33,182 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:46:33,184 [INFO] 
+[Check 31] 2026-03-26 23:46:33
+2026-03-26 23:46:33,320 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:46:33,321 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:46:33,389 [INFO] Log OK: 2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-26 23:46:33,455 [INFO] Progress: 25000 tested - OK
+2026-03-26 23:46:33,473 [WARNING] Could not verify min_trades: could not convert string to float: '20              # Повышен с 10'
+2026-03-26 23:46:33,473 [WARNING] Could not verify min_sharpe: could not convert string to float: '1.0             # Повышен с 0.8'
+2026-03-26 23:46:33,474 [WARNING] Could not verify min_wr: could not convert string to float: '0.60                # 60% Win Rate'
+2026-03-26 23:46:33,474 [INFO] Quality parameters OK ✓
+2026-03-26 23:46:33,474 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:47:33,475 [INFO] 
+[Check 32] 2026-03-26 23:47:33
+2026-03-26 23:47:33,600 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:47:33,601 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:47:33,671 [INFO] Log OK: 2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-26 23:47:33,738 [INFO] Progress: 25000 tested - OK
+2026-03-26 23:47:33,757 [WARNING] Could not verify min_trades: could not convert string to float: '20              # Повышен с 10'
+2026-03-26 23:47:33,757 [WARNING] Could not verify min_sharpe: could not convert string to float: '1.0             # Повышен с 0.8'
+2026-03-26 23:47:33,757 [WARNING] Could not verify min_wr: could not convert string to float: '0.60                # 60% Win Rate'
+2026-03-26 23:47:33,757 [INFO] Quality parameters OK ✓
+2026-03-26 23:47:33,757 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:48:33,763 [INFO] 
+[Check 33] 2026-03-26 23:48:33
+2026-03-26 23:48:33,894 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:48:33,894 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:48:33,960 [INFO] Log OK: 2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-26 23:48:34,026 [INFO] Progress: 25000 tested - OK
+2026-03-26 23:48:34,044 [WARNING] Could not verify min_trades: could not convert string to float: '20              # Повышен с 10'
+2026-03-26 23:48:34,044 [WARNING] Could not verify min_sharpe: could not convert string to float: '1.0             # Повышен с 0.8'
+2026-03-26 23:48:34,044 [WARNING] Could not verify min_wr: could not convert string to float: '0.60                # 60% Win Rate'
+2026-03-26 23:48:34,044 [INFO] Quality parameters OK ✓
+2026-03-26 23:48:34,044 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:49:34,049 [INFO] 
+[Check 34] 2026-03-26 23:49:34
+2026-03-26 23:49:34,175 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:49:34,175 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:49:34,241 [INFO] Log OK: 2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-26 23:49:34,308 [INFO] Progress: 25000 tested - OK
+2026-03-26 23:49:34,326 [WARNING] Could not verify min_trades: could not convert string to float: '20              # Повышен с 10'
+2026-03-26 23:49:34,327 [WARNING] Could not verify min_sharpe: could not convert string to float: '1.0             # Повышен с 0.8'
+2026-03-26 23:49:34,327 [WARNING] Could not verify min_wr: could not convert string to float: '0.60                # 60% Win Rate'
+2026-03-26 23:49:34,327 [INFO] Quality parameters OK ✓
+2026-03-26 23:49:34,327 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:50:34,328 [INFO] 
+[Check 35] 2026-03-26 23:50:34
+2026-03-26 23:50:34,450 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:50:34,451 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:50:34,517 [INFO] Log OK: 2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-26 23:50:34,593 [INFO] Progress: 25000 tested - OK
+2026-03-26 23:50:34,612 [WARNING] Could not verify min_trades: could not convert string to float: '20              # Повышен с 10'
+2026-03-26 23:50:34,612 [WARNING] Could not verify min_sharpe: could not convert string to float: '1.0             # Повышен с 0.8'
+2026-03-26 23:50:34,612 [WARNING] Could not verify min_wr: could not convert string to float: '0.60                # 60% Win Rate'
+2026-03-26 23:50:34,612 [INFO] Quality parameters OK ✓
+2026-03-26 23:50:34,612 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:51:34,618 [INFO] 
+[Check 36] 2026-03-26 23:51:34
+2026-03-26 23:51:34,751 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:51:34,751 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:51:34,820 [INFO] Log OK: 2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-26 23:51:34,885 [INFO] Progress: 25000 tested - OK
+2026-03-26 23:51:34,903 [WARNING] Could not verify min_trades: could not convert string to float: '20              # Повышен с 10'
+2026-03-26 23:51:34,903 [WARNING] Could not verify min_sharpe: could not convert string to float: '1.0             # Повышен с 0.8'
+2026-03-26 23:51:34,903 [WARNING] Could not verify min_wr: could not convert string to float: '0.60                # 60% Win Rate'
+2026-03-26 23:51:34,903 [INFO] Quality parameters OK ✓
+2026-03-26 23:51:34,903 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:52:34,909 [INFO] 
+[Check 37] 2026-03-26 23:52:34
+2026-03-26 23:52:35,031 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:52:35,031 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:52:35,102 [INFO] Log OK: 2026-03-26 23:41:56,222 [INFO] [19086] Tested: 25000/148690, Passed: 0
+2026-03-26 23:52:35,167 [INFO] Progress: 25000 tested - OK
+2026-03-26 23:52:35,185 [WARNING] Could not verify min_trades: could not convert string to float: '20              # Повышен с 10'
+2026-03-26 23:52:35,186 [WARNING] Could not verify min_sharpe: could not convert string to float: '1.0             # Повышен с 0.8'
+2026-03-26 23:52:35,186 [WARNING] Could not verify min_wr: could not convert string to float: '0.60                # 60% Win Rate'
+2026-03-26 23:52:35,186 [INFO] Quality parameters OK ✓
+2026-03-26 23:52:35,186 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:53:35,192 [INFO] 
+[Check 38] 2026-03-26 23:53:35
+2026-03-26 23:53:35,294 [ERROR] CRITICAL: Only -1 workers (expected 8)
+2026-03-26 23:53:35,295 [ERROR] Log not updated for 10.7 minutes (threshold: 10)
+2026-03-26 23:53:35,358 [INFO] Progress: 25000 tested - OK
+2026-03-26 23:53:35,374 [WARNING] Could not verify min_trades: could not convert string to float: '20              # Повышен с 10'
+2026-03-26 23:53:35,374 [WARNING] Could not verify min_sharpe: could not convert string to float: '1.0             # Повышен с 0.8'
+2026-03-26 23:53:35,374 [WARNING] Could not verify min_wr: could not convert string to float: '0.60                # 60% Win Rate'
+2026-03-26 23:53:35,375 [INFO] Quality parameters OK ✓
+2026-03-26 23:53:35,375 [WARNING] Issues detected, attempting restart...
+2026-03-26 23:53:35,375 [INFO] ============================================================
+2026-03-26 23:53:35,375 [INFO] ATTEMPTING RESTART...
+2026-03-26 23:53:35,375 [INFO] ============================================================
+2026-03-26 23:53:35,375 [INFO] Killing existing processes...
+2026-03-26 23:53:40,423 [INFO] Starting optimization...
+2026-03-26 23:53:40,435 [INFO] Restarted with PID: 20785
+2026-03-26 23:53:40,435 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:54:40,438 [INFO] 
+[Check 39] 2026-03-26 23:54:40
+2026-03-26 23:54:40,571 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:54:40,571 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:54:40,572 [ERROR] Log not updated for 11.8 minutes (threshold: 10)
+2026-03-26 23:54:40,637 [INFO] Progress: 25000 tested - OK
+2026-03-26 23:54:40,655 [WARNING] Could not verify min_trades: could not convert string to float: '20              # Повышен с 10'
+2026-03-26 23:54:40,655 [WARNING] Could not verify min_sharpe: could not convert string to float: '1.0             # Повышен с 0.8'
+2026-03-26 23:54:40,655 [WARNING] Could not verify min_wr: could not convert string to float: '0.60                # 60% Win Rate'
+2026-03-26 23:54:40,656 [INFO] Quality parameters OK ✓
+2026-03-26 23:54:40,656 [WARNING] Issues detected, attempting restart...
+2026-03-26 23:54:40,656 [INFO] ============================================================
+2026-03-26 23:54:40,656 [INFO] ATTEMPTING RESTART...
+2026-03-26 23:54:40,656 [INFO] ============================================================
+2026-03-26 23:54:40,656 [INFO] Killing existing processes...
+2026-03-26 23:54:45,733 [INFO] Starting optimization...
+2026-03-26 23:54:45,745 [INFO] Restarted with PID: 20831
+2026-03-26 23:54:45,745 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:55:45,747 [INFO] 
+[Check 40] 2026-03-26 23:55:45
+2026-03-26 23:55:45,877 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:55:45,877 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:55:45,878 [ERROR] Log not updated for 12.9 minutes (threshold: 10)
+2026-03-26 23:55:45,944 [INFO] Progress: 25000 tested - OK
+2026-03-26 23:55:45,962 [WARNING] Could not verify min_trades: could not convert string to float: '20              # Повышен с 10'
+2026-03-26 23:55:45,962 [WARNING] Could not verify min_sharpe: could not convert string to float: '1.0             # Повышен с 0.8'
+2026-03-26 23:55:45,962 [WARNING] Could not verify min_wr: could not convert string to float: '0.60                # 60% Win Rate'
+2026-03-26 23:55:45,963 [INFO] Quality parameters OK ✓
+2026-03-26 23:55:45,963 [WARNING] Issues detected, attempting restart...
+2026-03-26 23:55:45,963 [INFO] ============================================================
+2026-03-26 23:55:45,963 [INFO] ATTEMPTING RESTART...
+2026-03-26 23:55:45,963 [INFO] ============================================================
+2026-03-26 23:55:45,963 [INFO] Killing existing processes...
+2026-03-26 23:55:51,003 [INFO] Starting optimization...
+2026-03-26 23:55:51,015 [INFO] Restarted with PID: 20879
+2026-03-26 23:55:51,015 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:56:51,021 [INFO] 
+[Check 41] 2026-03-26 23:56:51
+2026-03-26 23:56:51,159 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:56:51,159 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:56:51,159 [ERROR] Log not updated for 14.0 minutes (threshold: 10)
+2026-03-26 23:56:51,225 [INFO] Progress: 25000 tested - OK
+2026-03-26 23:56:51,243 [WARNING] Could not verify min_trades: could not convert string to float: '20              # Повышен с 10'
+2026-03-26 23:56:51,243 [WARNING] Could not verify min_sharpe: could not convert string to float: '1.0             # Повышен с 0.8'
+2026-03-26 23:56:51,243 [WARNING] Could not verify min_wr: could not convert string to float: '0.60                # 60% Win Rate'
+2026-03-26 23:56:51,244 [INFO] Quality parameters OK ✓
+2026-03-26 23:56:51,244 [WARNING] Issues detected, attempting restart...
+2026-03-26 23:56:51,244 [INFO] ============================================================
+2026-03-26 23:56:51,244 [INFO] ATTEMPTING RESTART...
+2026-03-26 23:56:51,244 [INFO] ============================================================
+2026-03-26 23:56:51,244 [INFO] Killing existing processes...
+2026-03-26 23:56:56,290 [INFO] Starting optimization...
+2026-03-26 23:56:56,302 [INFO] Restarted with PID: 20930
+2026-03-26 23:56:56,302 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:57:56,313 [INFO] 
+[Check 42] 2026-03-26 23:57:56
+2026-03-26 23:57:56,415 [ERROR] CRITICAL: Only -1 workers (expected 8)
+2026-03-26 23:57:56,416 [ERROR] Log not updated for 15.1 minutes (threshold: 10)
+2026-03-26 23:57:56,479 [INFO] Progress: 25000 tested - OK
+2026-03-26 23:57:56,495 [WARNING] Could not verify min_trades: could not convert string to float: '20              # Повышен с 10'
+2026-03-26 23:57:56,495 [WARNING] Could not verify min_sharpe: could not convert string to float: '1.0             # Повышен с 0.8'
+2026-03-26 23:57:56,495 [WARNING] Could not verify min_wr: could not convert string to float: '0.60                # 60% Win Rate'
+2026-03-26 23:57:56,495 [INFO] Quality parameters OK ✓
+2026-03-26 23:57:56,495 [WARNING] Issues detected, attempting restart...
+2026-03-26 23:57:56,495 [INFO] ============================================================
+2026-03-26 23:57:56,495 [INFO] ATTEMPTING RESTART...
+2026-03-26 23:57:56,495 [INFO] ============================================================
+2026-03-26 23:57:56,496 [INFO] Killing existing processes...
+2026-03-26 23:58:01,540 [INFO] Starting optimization...
+2026-03-26 23:58:01,553 [INFO] Restarted with PID: 21002
+2026-03-26 23:58:01,553 [INFO] Check complete, waiting 60 seconds...
+2026-03-26 23:59:01,555 [INFO] 
+[Check 43] 2026-03-26 23:59:01
+2026-03-26 23:59:01,684 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-26 23:59:01,684 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-26 23:59:01,685 [ERROR] Log not updated for 16.2 minutes (threshold: 10)
+2026-03-26 23:59:01,749 [INFO] Progress: 25000 tested - OK
+2026-03-26 23:59:01,768 [WARNING] Could not verify min_trades: could not convert string to float: '20              # Повышен с 10'
+2026-03-26 23:59:01,768 [WARNING] Could not verify min_sharpe: could not convert string to float: '1.0             # Повышен с 0.8'
+2026-03-26 23:59:01,768 [WARNING] Could not verify min_wr: could not convert string to float: '0.60                # 60% Win Rate'
+2026-03-26 23:59:01,768 [INFO] Quality parameters OK ✓
+2026-03-26 23:59:01,768 [WARNING] Issues detected, attempting restart...
+2026-03-26 23:59:01,769 [INFO] ============================================================
+2026-03-26 23:59:01,769 [INFO] ATTEMPTING RESTART...
+2026-03-26 23:59:01,769 [INFO] ============================================================
+2026-03-26 23:59:01,769 [INFO] Killing existing processes...
+2026-03-26 23:59:06,814 [INFO] Starting optimization...
+2026-03-26 23:59:06,826 [INFO] Restarted with PID: 21052
+2026-03-26 23:59:06,827 [INFO] Check complete, waiting 60 seconds...
+2026-03-27 00:00:06,831 [INFO] 
+[Check 44] 2026-03-27 00:00:06
+2026-03-27 00:00:06,961 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-27 00:00:06,961 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-27 00:00:06,961 [ERROR] Log not updated for 17.3 minutes (threshold: 10)
+2026-03-27 00:00:07,026 [INFO] Progress: 25000 tested - OK
+2026-03-27 00:00:07,045 [WARNING] Could not verify min_trades: could not convert string to float: '20              # Повышен с 10'
+2026-03-27 00:00:07,045 [WARNING] Could not verify min_sharpe: could not convert string to float: '1.0             # Повышен с 0.8'
+2026-03-27 00:00:07,045 [WARNING] Could not verify min_wr: could not convert string to float: '0.60                # 60% Win Rate'
+2026-03-27 00:00:07,045 [INFO] Quality parameters OK ✓
+2026-03-27 00:00:07,045 [WARNING] Issues detected, attempting restart...
+2026-03-27 00:00:07,046 [INFO] ============================================================
+2026-03-27 00:00:07,046 [INFO] ATTEMPTING RESTART...
+2026-03-27 00:00:07,046 [INFO] ============================================================
+2026-03-27 00:00:07,046 [INFO] Killing existing processes...
+2026-03-27 00:00:12,101 [INFO] Starting optimization...
+2026-03-27 00:00:12,113 [INFO] Restarted with PID: 21145
+2026-03-27 00:00:12,113 [INFO] Check complete, waiting 60 seconds...
+2026-03-27 00:01:12,107 [INFO] 
+[Check 45] 2026-03-27 00:01:12
+2026-03-27 00:01:12,244 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-27 00:01:12,244 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-27 00:01:12,244 [ERROR] Log not updated for 18.3 minutes (threshold: 10)
+2026-03-27 00:01:12,311 [INFO] Progress: 25000 tested - OK
+2026-03-27 00:01:12,330 [WARNING] Could not verify min_trades: could not convert string to float: '20              # Повышен с 10'
+2026-03-27 00:01:12,330 [WARNING] Could not verify min_sharpe: could not convert string to float: '1.0             # Повышен с 0.8'
+2026-03-27 00:01:12,330 [WARNING] Could not verify min_wr: could not convert string to float: '0.60                # 60% Win Rate'
+2026-03-27 00:01:12,330 [INFO] Quality parameters OK ✓
+2026-03-27 00:01:12,331 [WARNING] Issues detected, attempting restart...
+2026-03-27 00:01:12,331 [INFO] ============================================================
+2026-03-27 00:01:12,331 [INFO] ATTEMPTING RESTART...
+2026-03-27 00:01:12,331 [INFO] ============================================================
+2026-03-27 00:01:12,331 [INFO] Killing existing processes...
+2026-03-27 00:01:17,373 [INFO] Starting optimization...
+2026-03-27 00:01:17,386 [INFO] Restarted with PID: 21263
+2026-03-27 00:01:17,386 [INFO] Check complete, waiting 60 seconds...
+2026-03-27 00:02:17,387 [INFO] 
+[Check 46] 2026-03-27 00:02:17
+2026-03-27 00:02:17,515 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-27 00:02:17,515 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-27 00:02:17,515 [ERROR] Log not updated for 19.4 minutes (threshold: 10)
+2026-03-27 00:02:17,585 [INFO] Progress: 25000 tested - OK
+2026-03-27 00:02:17,603 [WARNING] Could not verify min_trades: could not convert string to float: '20              # Повышен с 10'
+2026-03-27 00:02:17,603 [WARNING] Could not verify min_sharpe: could not convert string to float: '1.0             # Повышен с 0.8'
+2026-03-27 00:02:17,604 [WARNING] Could not verify min_wr: could not convert string to float: '0.60                # 60% Win Rate'
+2026-03-27 00:02:17,604 [INFO] Quality parameters OK ✓
+2026-03-27 00:02:17,604 [WARNING] Issues detected, attempting restart...
+2026-03-27 00:02:17,604 [INFO] ============================================================
+2026-03-27 00:02:17,604 [INFO] ATTEMPTING RESTART...
+2026-03-27 00:02:17,604 [INFO] ============================================================
+2026-03-27 00:02:17,604 [INFO] Killing existing processes...
+2026-03-27 00:02:22,655 [INFO] Starting optimization...
+2026-03-27 00:02:22,668 [INFO] Restarted with PID: 21361
+2026-03-27 00:02:22,668 [INFO] Check complete, waiting 60 seconds...
+2026-03-27 00:03:22,679 [INFO] 
+[Check 47] 2026-03-27 00:03:22
+2026-03-27 00:03:22,787 [ERROR] CRITICAL: Only -1 workers (expected 8)
+2026-03-27 00:03:22,788 [ERROR] Log not updated for 20.5 minutes (threshold: 10)
+2026-03-27 00:03:22,852 [INFO] Progress: 25000 tested - OK
+2026-03-27 00:03:22,869 [WARNING] Could not verify min_trades: could not convert string to float: '20              # Повышен с 10'
+2026-03-27 00:03:22,869 [WARNING] Could not verify min_sharpe: could not convert string to float: '1.0             # Повышен с 0.8'
+2026-03-27 00:03:22,869 [WARNING] Could not verify min_wr: could not convert string to float: '0.60                # 60% Win Rate'
+2026-03-27 00:03:22,870 [INFO] Quality parameters OK ✓
+2026-03-27 00:03:22,870 [WARNING] Issues detected, attempting restart...
+2026-03-27 00:03:22,870 [INFO] ============================================================
+2026-03-27 00:03:22,870 [INFO] ATTEMPTING RESTART...
+2026-03-27 00:03:22,870 [INFO] ============================================================
+2026-03-27 00:03:22,870 [INFO] Killing existing processes...
+2026-03-27 00:03:27,909 [INFO] Starting optimization...
+2026-03-27 00:03:27,932 [INFO] Restarted with PID: 21467
+2026-03-27 00:03:27,933 [INFO] Check complete, waiting 60 seconds...
+2026-03-27 01:22:17,114 [INFO] ============================================================
+2026-03-27 01:22:17,114 [INFO] QUALITY GUARD - Автономный мониторинг
+2026-03-27 01:22:17,114 [INFO] ============================================================
+2026-03-27 01:22:17,115 [INFO] Quality parameters: {'min_trades': 10, 'min_sharpe': 0.8, 'min_wr': 0.6}
+2026-03-27 01:22:17,115 [INFO] Check interval: 60 seconds
+2026-03-27 01:22:17,115 [INFO] 
+2026-03-27 01:22:17,115 [INFO] 
+[Check 1] 2026-03-27 01:22:17
+2026-03-27 01:22:17,243 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-27 01:22:17,243 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-27 01:22:17,243 [ERROR] Log not updated for 99.4 minutes (threshold: 10)
+2026-03-27 01:22:17,310 [INFO] Progress: 25000 tested - OK
+2026-03-27 01:22:17,330 [INFO] Quality parameters OK ✓
+2026-03-27 01:22:17,330 [WARNING] Issues detected, attempting restart...
+2026-03-27 01:22:17,330 [INFO] ============================================================
+2026-03-27 01:22:17,330 [INFO] ATTEMPTING RESTART...
+2026-03-27 01:22:17,330 [INFO] ============================================================
+2026-03-27 01:22:17,330 [INFO] Killing existing processes...
+2026-03-27 01:22:22,407 [INFO] Starting optimization...
+2026-03-27 01:22:22,420 [INFO] Restarted with PID: 25451
+2026-03-27 01:22:22,420 [INFO] Check complete, waiting 60 seconds...
+2026-03-27 01:23:22,421 [INFO] 
+[Check 2] 2026-03-27 01:23:22
+2026-03-27 01:23:22,552 [WARNING] Low CPU: 0.0% (threshold: 10%)
+2026-03-27 01:23:22,552 [INFO] Workers: 8, CPU: 0.0% - OK
+2026-03-27 01:23:22,552 [ERROR] Log not updated for 100.5 minutes (threshold: 10)
+2026-03-27 01:23:22,618 [INFO] Progress: 25000 tested - OK
+2026-03-27 01:23:22,639 [INFO] Quality parameters OK ✓
+2026-03-27 01:23:22,639 [WARNING] Issues detected, attempting restart...
+2026-03-27 01:23:22,639 [INFO] ============================================================
+2026-03-27 01:23:22,639 [INFO] ATTEMPTING RESTART...
+2026-03-27 01:23:22,640 [INFO] ============================================================
+2026-03-27 01:23:22,640 [INFO] Killing existing processes...
+2026-03-27 01:23:27,718 [INFO] Starting optimization...
+2026-03-27 01:23:27,731 [INFO] Restarted with PID: 25597
+2026-03-27 01:23:27,731 [INFO] Check complete, waiting 60 seconds...

@@ -1,0 +1,113 @@
+2026-03-26 12:50:33,005 [INFO] [98108] ================================================================================
+2026-03-26 12:50:33,006 [INFO] [98108] STARTWO PARALLEL RUN - 8 CORES (FIXED)
+2026-03-26 12:50:33,006 [INFO] [98108] ================================================================================
+2026-03-26 12:50:33,029 [INFO] [98108] Config loaded
+2026-03-26 12:50:33,037 [INFO] [98108] Tickers to process: 97
+2026-03-26 12:50:33,037 [INFO] [98108] Checkpoint manager initialized: checkpoints
+2026-03-26 12:50:33,037 [INFO] [98108] Already completed: 0
+2026-03-26 12:50:33,037 [INFO] [98108] Remaining to process: 97
+2026-03-26 12:50:33,037 [INFO] [98108] Starting parallel processing with 8 workers...
+2026-03-26 12:50:33,064 [INFO] [98136] [AFKS] Starting...
+2026-03-26 12:50:33,065 [INFO] [98138] [AKRN] Starting...
+2026-03-26 12:50:33,065 [INFO] [98137] [AFLT] Starting...
+2026-03-26 12:50:33,066 [INFO] [98139] [ALRS] Starting...
+2026-03-26 12:50:33,066 [INFO] [98140] [AQUA] Starting...
+2026-03-26 12:50:33,067 [INFO] [98142] [BANE] Starting...
+2026-03-26 12:50:33,067 [INFO] [98141] [ASTR] Starting...
+2026-03-26 12:50:33,067 [INFO] [98143] [BANEP] Starting...
+2026-03-26 12:50:33,144 [INFO] [98140] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-26 12:50:33,145 [INFO] [98138] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-26 12:50:33,145 [INFO] [98140] [AQUA] Starting optimization...
+2026-03-26 12:50:33,145 [INFO] [98138] [AKRN] Starting optimization...
+2026-03-26 12:50:33,145 [INFO] [98137] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-26 12:50:33,146 [INFO] [98143] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-26 12:50:33,146 [INFO] [98142] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-26 12:50:33,146 [INFO] [98137] [AFLT] Starting optimization...
+2026-03-26 12:50:33,146 [INFO] [98143] [BANEP] Starting optimization...
+2026-03-26 12:50:33,147 [INFO] [98142] [BANE] Starting optimization...
+2026-03-26 12:50:33,147 [INFO] [98136] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-26 12:50:33,148 [INFO] [98136] [AFKS] Starting optimization...
+2026-03-26 12:50:33,149 [INFO] [98141] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-26 12:50:33,150 [INFO] [98141] [ASTR] Starting optimization...
+2026-03-26 12:50:33,156 [INFO] [98140] [AQUA] Regime: bull
+2026-03-26 12:50:33,158 [INFO] [98143] [BANEP] Regime: bear
+2026-03-26 12:50:33,158 [INFO] [98138] [AKRN] Regime: bear
+2026-03-26 12:50:33,158 [INFO] [98142] [BANE] Regime: bull
+2026-03-26 12:50:33,159 [INFO] [98136] [AFKS] Regime: bear
+2026-03-26 12:50:33,159 [INFO] [98137] [AFLT] Regime: bull
+2026-03-26 12:50:33,162 [INFO] [98139] Optimizer initialized with 11 strategies (5 long + 6 short) + Walk-Forward + backtesting.py library
+2026-03-26 12:50:33,164 [INFO] [98139] [ALRS] Starting optimization...
+2026-03-26 12:50:33,164 [INFO] [98141] [ASTR] Regime: bear
+2026-03-26 12:50:33,177 [INFO] [98139] [ALRS] Regime: bull
+2026-03-26 12:50:35,502 [INFO] [98142] Generated 1189485 parameter combinations for BANE
+2026-03-26 12:50:35,533 [INFO] [98137] Generated 1189485 parameter combinations for AFLT
+2026-03-26 12:50:35,537 [INFO] [98136] Generated 1189485 parameter combinations for AFKS
+2026-03-26 12:50:35,542 [INFO] [98143] Generated 1189485 parameter combinations for BANEP
+2026-03-26 12:50:35,550 [INFO] [98140] Generated 1189485 parameter combinations for AQUA
+2026-03-26 12:50:35,554 [INFO] [98139] Generated 1189485 parameter combinations for ALRS
+2026-03-26 12:50:35,554 [INFO] [98138] Generated 1189485 parameter combinations for AKRN
+2026-03-26 12:50:35,558 [INFO] [98141] Generated 1189485 parameter combinations for ASTR
+2026-03-26 12:50:37,310 [INFO] [98142] [BANE] Tested: 1000/1189485, Passed: 0
+2026-03-26 12:50:37,339 [INFO] [98140] [AQUA] Tested: 1000/1189485, Passed: 0
+2026-03-26 12:50:37,347 [INFO] [98137] [AFLT] Tested: 1000/1189485, Passed: 0
+2026-03-26 12:50:37,352 [INFO] [98139] [ALRS] Tested: 1000/1189485, Passed: 0
+2026-03-26 12:50:37,355 [INFO] [98143] [BANEP] Tested: 1000/1189485, Passed: 0
+2026-03-26 12:50:37,356 [INFO] [98136] [AFKS] Tested: 1000/1189485, Passed: 0
+2026-03-26 12:50:37,359 [INFO] [98138] [AKRN] Tested: 1000/1189485, Passed: 0
+2026-03-26 12:50:37,366 [INFO] [98141] [ASTR] Tested: 1000/1189485, Passed: 0
+2026-03-26 12:50:39,162 [INFO] [98142] [BANE] Tested: 2000/1189485, Passed: 0
+2026-03-26 12:50:39,185 [INFO] [98140] [AQUA] Tested: 2000/1189485, Passed: 0
+2026-03-26 12:50:39,189 [INFO] [98143] [BANEP] Tested: 2000/1189485, Passed: 0
+2026-03-26 12:50:39,196 [INFO] [98139] [ALRS] Tested: 2000/1189485, Passed: 0
+2026-03-26 12:50:39,202 [INFO] [98137] [AFLT] Tested: 2000/1189485, Passed: 0
+2026-03-26 12:50:39,204 [INFO] [98136] [AFKS] Tested: 2000/1189485, Passed: 0
+2026-03-26 12:50:39,214 [INFO] [98138] [AKRN] Tested: 2000/1189485, Passed: 0
+2026-03-26 12:50:39,220 [INFO] [98141] [ASTR] Tested: 2000/1189485, Passed: 0
+2026-03-26 12:50:41,054 [INFO] [98142] [BANE] Tested: 3000/1189485, Passed: 0
+2026-03-26 12:50:41,062 [INFO] [98136] [AFKS] Tested: 3000/1189485, Passed: 0
+2026-03-26 12:50:41,072 [INFO] [98140] [AQUA] Tested: 3000/1189485, Passed: 0
+2026-03-26 12:50:41,082 [INFO] [98141] [ASTR] Tested: 3000/1189485, Passed: 0
+2026-03-26 12:50:41,088 [INFO] [98143] [BANEP] Tested: 3000/1189485, Passed: 0
+2026-03-26 12:50:41,094 [INFO] [98137] [AFLT] Tested: 3000/1189485, Passed: 0
+2026-03-26 12:50:41,094 [INFO] [98139] [ALRS] Tested: 3000/1189485, Passed: 0
+2026-03-26 12:50:41,105 [INFO] [98138] [AKRN] Tested: 3000/1189485, Passed: 0
+2026-03-26 12:50:42,877 [INFO] [98140] [AQUA] Tested: 4000/1189485, Passed: 0
+2026-03-26 12:50:42,878 [INFO] [98136] [AFKS] Tested: 4000/1189485, Passed: 0
+2026-03-26 12:50:42,885 [INFO] [98142] [BANE] Tested: 4000/1189485, Passed: 0
+2026-03-26 12:50:42,886 [INFO] [98141] [ASTR] Tested: 4000/1189485, Passed: 0
+2026-03-26 12:50:42,890 [INFO] [98137] [AFLT] Tested: 4000/1189485, Passed: 0
+2026-03-26 12:50:42,907 [INFO] [98138] [AKRN] Tested: 4000/1189485, Passed: 0
+2026-03-26 12:50:42,907 [INFO] [98143] [BANEP] Tested: 4000/1189485, Passed: 0
+2026-03-26 12:50:42,908 [INFO] [98139] [ALRS] Tested: 4000/1189485, Passed: 0
+2026-03-26 12:50:44,833 [INFO] [98140] [AQUA] Tested: 5000/1189485, Passed: 0
+2026-03-26 12:50:44,860 [INFO] [98141] [ASTR] Tested: 5000/1189485, Passed: 0
+2026-03-26 12:50:44,868 [INFO] [98136] [AFKS] Tested: 5000/1189485, Passed: 0
+2026-03-26 12:50:44,880 [INFO] [98143] [BANEP] Tested: 5000/1189485, Passed: 0
+2026-03-26 12:50:44,881 [INFO] [98142] [BANE] Tested: 5000/1189485, Passed: 0
+2026-03-26 12:50:44,894 [INFO] [98137] [AFLT] Tested: 5000/1189485, Passed: 0
+2026-03-26 12:50:44,903 [INFO] [98139] [ALRS] Tested: 5000/1189485, Passed: 0
+2026-03-26 12:50:44,909 [INFO] [98138] [AKRN] Tested: 5000/1189485, Passed: 0
+2026-03-26 12:50:46,749 [INFO] [98140] [AQUA] Tested: 6000/1189485, Passed: 0
+2026-03-26 12:50:46,759 [INFO] [98142] [BANE] Tested: 6000/1189485, Passed: 0
+2026-03-26 12:50:46,763 [INFO] [98138] [AKRN] Tested: 6000/1189485, Passed: 0
+2026-03-26 12:50:46,779 [INFO] [98141] [ASTR] Tested: 6000/1189485, Passed: 0
+2026-03-26 12:50:46,779 [INFO] [98143] [BANEP] Tested: 6000/1189485, Passed: 0
+2026-03-26 12:50:46,787 [INFO] [98136] [AFKS] Tested: 6000/1189485, Passed: 0
+2026-03-26 12:50:46,794 [INFO] [98137] [AFLT] Tested: 6000/1189485, Passed: 0
+2026-03-26 12:50:46,833 [INFO] [98139] [ALRS] Tested: 6000/1189485, Passed: 0
+2026-03-26 12:50:48,538 [INFO] [98140] [AQUA] Tested: 7000/1189485, Passed: 0
+2026-03-26 12:50:48,539 [INFO] [98142] [BANE] Tested: 7000/1189485, Passed: 0
+2026-03-26 12:50:48,545 [INFO] [98138] [AKRN] Tested: 7000/1189485, Passed: 0
+2026-03-26 12:50:48,562 [INFO] [98143] [BANEP] Tested: 7000/1189485, Passed: 0
+2026-03-26 12:50:48,569 [INFO] [98141] [ASTR] Tested: 7000/1189485, Passed: 0
+2026-03-26 12:50:48,573 [INFO] [98136] [AFKS] Tested: 7000/1189485, Passed: 0
+2026-03-26 12:50:48,590 [INFO] [98137] [AFLT] Tested: 7000/1189485, Passed: 0
+2026-03-26 12:50:48,622 [INFO] [98139] [ALRS] Tested: 7000/1189485, Passed: 0
+2026-03-26 12:50:50,405 [INFO] [98140] [AQUA] Tested: 8000/1189485, Passed: 0
+2026-03-26 12:50:50,411 [INFO] [98141] [ASTR] Tested: 8000/1189485, Passed: 0
+2026-03-26 12:50:50,420 [INFO] [98138] [AKRN] Tested: 8000/1189485, Passed: 0
+2026-03-26 12:50:50,423 [INFO] [98142] [BANE] Tested: 8000/1189485, Passed: 0
+2026-03-26 12:50:50,423 [INFO] [98136] [AFKS] Tested: 8000/1189485, Passed: 0
+2026-03-26 12:50:50,427 [INFO] [98143] [BANEP] Tested: 8000/1189485, Passed: 0
+2026-03-26 12:50:50,476 [INFO] [98137] [AFLT] Tested: 8000/1189485, Passed: 0
+2026-03-26 12:50:50,489 [INFO] [98139] [ALRS] Tested: 8000/1189485, Passed: 0
