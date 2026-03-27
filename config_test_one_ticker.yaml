@@ -1,0 +1,137 @@
+# StartTwo Configuration - TEST ONE TICKER (SBER)
+# ================================================
+
+# Тickers - ТЕСТ НА ОДНОМ ТИКЕРЕ
+tickers_file: "test_ticker.csv"
+min_data_days: 200
+
+# Periods (3 года: 2023-2025)
+train_period: "2023-01-01"
+test_period: "2025-12-31"
+oos_period: "2026-01-01"
+
+# Walk-Forward - КАЧЕСТВО ПРЕЖДЕ ВСЕГО (Вариант B)
+wf_configs:
+  rolling:
+    name: "quality_first"
+    train_days: 400    # 400 дней для тренировки (больше данных = надежнее)
+    test_days: 360     # 360 дней для теста (год данных = надежный Sharpe)
+    oos_days: 0
+    n_periods: 1       # 1 период (но более надежный)
+
+# Parameters - MAXIMUM из config.yaml (как было в daily)
+parameters:
+  ema:
+    fast: [3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30]
+    slow: [15, 18, 20, 22, 25, 28, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80]
+
+  sma:
+    fast: [5, 6, 7, 8, 9, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30]
+    slow: [30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100, 110, 120, 130, 140, 150]
+
+  rsi:
+    period: [10, 12, 14, 16, 18, 20, 21, 22, 24, 26, 28, 30]
+    oversold: [20, 25, 30]
+    overbought: [70, 75, 80]
+
+  macd:
+    fast: [10, 11, 12, 13, 14, 15]
+    slow: [24, 26, 28, 30, 32, 34]
+    signal: [8, 9, 10, 11, 12]
+
+  atr:
+    period: [14, 21, 28]
+    multiplier: [1.5, 2.0, 2.5, 3.0]
+
+  bollinger:
+    period: [15, 20, 25]
+    std: [1.5, 2.0, 2.5]
+
+  tp: [0.02, 0.025, 0.03, 0.035, 0.04, 0.045, 0.05, 0.055, 0.06, 0.07, 0.08]
+  ts: [0.01, 0.015, 0.02, 0.025, 0.03, 0.035, 0.04]
+
+# Strategies
+strategies:
+  - ema_crossover
+  - sma_crossover
+  - sma_ema_both
+  - rsi_ema
+  - rsi_sma
+  - macd_crossover
+  - atr_adaptive
+
+# Filters - ТОЛЬКО БАЗА (min trades, sharpe, WR)
+filters:
+  level_0:
+    min_trades: 10
+    min_sharpe: 0.8
+    min_wr: 0.60
+    early_stop_wr: 0.65
+    early_stop_sharpe: 1.0
+
+  # Сохранять ТОП-30 на тикер (15 long + 15 short)
+  top_per_ticker: 30
+  top_per_direction: 15
+  top_per_regime: 5
+
+# Scoring
+scoring:
+  primary: "multi_objective"
+  weights:
+    sharpe: 0.40
+    return: 0.30
+    win_rate: 0.20
+    stability: 0.10
+
+  diversity_bonus: 0.15
+
+# Portfolios - ОДИН ТИКЕР
+portfolios:
+  total: 10
+
+  distribution:
+    by_ticker: 10
+    by_strategy: 0
+    by_regime: 0
+    by_tp_sl: 0
+
+# Parallel processing - 8 ядер
+parallel:
+  n_workers: 8          # 8 воркеров
+  chunk_size: 1
+  timeout: 600
+
+# Checkpointing
+checkpoint:
+  enabled: true
+  dir: "checkpoints_test"
+  save_interval: "per_ticker"
+  resume_on_start: true
+
+# Results
+results:
+  format: "multi_index"
+  save_top_by: ["ticker", "strategy", "regime", "all"]
+  top_n: 10
+  files:
+    raw: "results_test/raw/results.json"
+    processed: "results_test/processed/strategies.csv"
+    top_overall: "results_test/top/top_overall.csv"
+    top_by_ticker: "results_test/top/by_ticker/"
+    top_by_strategy: "results_test/top/by_strategy/"
+    top_by_regime: "results_test/top/by_regime/"
+    summary: "results_test/summary/summary.json"
+    portfolios: "results_test/portfolios/portfolios.json"
+
+# Regime detection
+regimes:
+  enabled: true
+  types:
+    - bull
+    - bear
+    - ranging
+  min_strategies_per_regime: 2
+
+# Realtime - отключен для теста
+realtime:
+  enabled: false

@@ -1,0 +1,173 @@
+# Optimized Configuration - 400K Combinations per Ticker
+# =========================================================
+# Based on MASSIVE_OPTIMIZATION_RANGES.md insights
+# Goal: 30-60 S-TIER strategies with quality focus
+
+# Tickers
+tickers_file: "test_ticker.csv"  # Start with 1, then expand to 100
+min_data_days: 200
+
+# Periods (3 года: 2023-2025)
+train_period: "2023-01-01"
+test_period: "2025-12-31"
+oos_period: "2026-01-01"
+
+# Walk-Forward - SMART TWO-STAGE
+wf_configs:
+  # Stage 1: Quick validation (filter out 95% junk)
+  quick:
+    name: "quick_filter"
+    train_days: 200
+    test_days: 90         # 3 months - enough for initial check
+    n_periods: 1
+
+  # Stage 2: Full validation (only promising strategies)
+  full:
+    name: "full_validation"
+    train_days: 400
+    test_days: 360        # 1 year - reliable Sharpe
+    n_periods: 1
+
+# Parameters - ORIGINAL RANGES + OPTIMIZED TP/SL
+parameters:
+  # EMA - ORIGINAL RANGE
+  ema:
+    fast: [3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30]
+    slow: [15, 18, 20, 22, 25, 28, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80]
+
+  # SMA - ORIGINAL RANGE
+  sma:
+    fast: [5, 6, 7, 8, 9, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30]
+    slow: [30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100, 110, 120, 130, 140, 150]
+
+  # RSI - ORIGINAL RANGE
+  rsi:
+    period: [10, 12, 14, 16, 18, 20, 21, 22, 24, 26, 28, 30]
+    oversold: [20, 25, 30]
+    overbought: [70, 75, 80]
+
+  # MACD - ORIGINAL RANGE
+  macd:
+    fast: [10, 11, 12, 13, 14, 15]
+    slow: [24, 26, 28, 30, 32, 34]
+    signal: [8, 9, 10, 11, 12]
+
+  # ATR - ORIGINAL RANGE
+  atr:
+    period: [14, 21, 28]
+    multiplier: [1.5, 2.0, 2.5, 3.0]
+
+  # Bollinger - ORIGINAL RANGE
+  bollinger:
+    period: [15, 20, 25]
+    std: [1.5, 2.0, 2.5]
+
+  # TP/SL - OPTIMIZED (only this optimization!)
+  tp: [0.08, 0.10, 0.12, 0.15, 0.20]            # 5 (vs 11) - TP=12% optimal
+  ts: [0.03, 0.05, 0.07, 0.10]                  # 4 (vs 7) - SL=5% optimal
+
+# Strategies
+strategies:
+  - ema_crossover
+  - sma_crossover
+  - sma_ema_both
+  - rsi_ema
+  - rsi_sma
+  - macd_crossover
+  - atr_adaptive
+
+# THREE-STAGE FILTERS
+filters:
+  # STAGE 1: Quick filter (VERY permissive - just filter obvious junk)
+  stage_1_quick:
+    min_trades: 3         # Very low - just need some trades
+    min_sharpe: -1.0      # Disable - accept any Sharpe
+    min_wr: 0.35          # Low - only filter terrible strategies
+    early_stop_wr: 0.30
+    early_stop_trades: 2
+    max_results_per_ticker: 10000  # Keep top 10K
+
+  # STAGE 2: Quality filter (strict)
+  stage_2_quality:
+    min_trades: 8
+    min_sharpe: 0.6
+    min_wr: 0.50
+    early_stop_wr: 0.45
+    early_stop_sharpe: 0.5
+    max_results_per_ticker: 200   # Keep top 200
+
+  # STAGE 3: S-TIER filter (very strict)
+  stage_3_stier:
+    min_trades: 12
+    min_sharpe: 1.2          # High Sharpe
+    min_wr: 0.70             # 70% Win Rate (S-TIER from file)
+    min_profit_factor: 1.5
+    max_drawdown: 0.15       # 15% max drawdown
+    goal: "Final 30-60 strategies"
+
+  # Save top per category
+  top_per_ticker: 30
+  top_per_direction: 15
+  top_per_regime: 5
+
+# Scoring - multi-objective
+scoring:
+  primary: "multi_objective"
+  weights:
+    sharpe: 0.40
+    return: 0.30
+    win_rate: 0.20
+    stability: 0.10
+
+  diversity_bonus: 0.15
+
+# Portfolios
+portfolios:
+  total: 10
+
+  distribution:
+    by_ticker: 10
+    by_strategy: 0
+    by_regime: 0
+    by_tp_sl: 0
+
+# Parallel processing - 8 CORES (MANDATORY)
+parallel:
+  n_workers: 8
+  chunk_size: 1
+  timeout: 600
+
+# Checkpointing
+checkpoint:
+  enabled: true
+  dir: "checkpoints_optimized"
+  save_interval: "per_ticker"
+  resume_on_start: true
+
+# Results
+results:
+  format: "multi_index"
+  save_top_by: ["ticker", "strategy", "regime", "all"]
+  top_n: 10
+  files:
+    raw: "results_optimized/raw/results.json"
+    processed: "results_optimized/processed/strategies.csv"
+    top_overall: "results_optimized/top/top_overall.csv"
+    top_by_ticker: "results_optimized/top/by_ticker/"
+    top_by_strategy: "results_optimized/top/by_strategy/"
+    top_by_regime: "results_optimized/top/by_regime/"
+    summary: "results_optimized/summary/summary.json"
+    portfolios: "results_optimized/portfolios/portfolios.json"
+
+# Regime detection
+regimes:
+  enabled: true
+  types:
+    - bull
+    - bear
+    - ranging
+  min_strategies_per_regime: 2
+
+# Realtime - disabled for optimization
+realtime:
+  enabled: false

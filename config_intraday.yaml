@@ -1,0 +1,140 @@
+# StartTwo Configuration - INTRADAY VERSION
+# =======================================
+
+# Tickers
+tickers_file: "tickers_2024_2025.csv"
+min_data_days: 200  # Для intraday это больше 200 свечей
+
+# Periods (12 месяцев для intraday)
+train_period: "2024-04-01"
+test_period: "2025-03-31"
+oos_period: "2025-04-01"  # Для финального теста
+
+# Walk-Forward для intraday
+wf_configs:
+  rolling_1h:
+    name: "rolling_1h"
+    train_days: 600     # 600 часов (~75 торговых дней)
+    test_days: 200      # 200 часов (~25 торговых дней)
+    oos_days: 0
+    n_periods: 3        # 3 периода для проверки robustness
+
+# Параметры для INTRADAY (оптимизировано для 5-дневного horizon)
+parameters:
+  # EMA/SMA параметры - более быстрые для intraday
+  ema:
+    fast: [3, 5, 7, 9, 11, 13, 15]  # Быстрые EMA
+    slow: [15, 20, 25, 30, 40, 50, 60]  # Медленные EMA
+
+  sma:
+    fast: [5, 7, 10, 13, 15, 20]
+    slow: [25, 30, 40, 50, 60, 75, 100]
+
+  # RSI - более чувствительный
+  rsi:
+    period: [7, 10, 14, 21]
+    oversold: [20, 25, 30]
+    overbought: [70, 75, 80]
+
+  # MACD - быстрые сигналы
+  macd:
+    fast: [6, 8, 10, 12]
+    slow: [15, 20, 26, 30]
+    signal: [6, 8, 9, 12]
+
+  # Bollinger Bands
+  bollinger:
+    period: [15, 20]
+    std: [1.5, 2.0, 2.5]
+
+  # TP/SL для intraday (0.3% - 2%)
+  tp: [0.003, 0.005, 0.008, 0.01, 0.015, 0.02]  # 0.3% - 2%
+  ts: [0.002, 0.003, 0.005, 0.008, 0.01]     # 0.2% - 1%
+
+# Strategies
+strategies:
+  - ema_crossover
+  - sma_crossover
+  - sma_ema_both
+  - rsi_ema
+  - macd_crossover
+  - atr_adaptive
+
+# Filters (строгие для intraday)
+filters:
+  level_0:
+    min_trades: 30       # Больше трейдов для статистики
+    min_sharpe: 0.8      # Высокий Sharpe
+    min_wr: 0.50         # Win Rate 50%+
+    early_stop_wr: 0.60
+    early_stop_sharpe: 1.0
+
+  # Сохранять ТОП-30 на тикер
+  top_per_ticker: 30
+  top_per_direction: 15
+  top_per_regime: 5
+
+# Scoring (акцент на стабильность)
+scoring:
+  primary: "multi_objective"
+  weights:
+    sharpe: 0.50         # Больше вес Sharpe для стабильности
+    return: 0.25        # Меньше вес return (избегаем overfitting)
+    win_rate: 0.20      # Win Rate важен
+    stability: 0.05     # Стабильность
+
+  diversity_bonus: 0.15
+
+# Portfolios
+portfolios:
+  total: 300
+  distribution:
+    by_ticker: 120
+    by_strategy: 120
+    by_regime: 30
+    by_tp_sl: 30
+
+# Parallel processing
+parallel:
+  n_workers: 8
+  chunk_size: 1
+  timeout: 600
+
+# Checkpointing
+checkpoint:
+  enabled: true
+  dir: "checkpoints_intraday"
+  save_interval: "per_ticker"
+  resume_on_start: true
+
+# Results
+results:
+  format: "multi_index"
+  save_top_by: ["ticker", "strategy", "regime", "all"]
+  top_n: 10
+  files:
+    raw: "results_intraday/raw/results.json"
+    processed: "results_intraday/processed/strategies.csv"
+    top_overall: "results_intraday/top/top_overall.csv"
+    top_by_ticker: "results_intraday/top/by_ticker/"
+    top_by_strategy: "results_intraday/top/by_strategy/"
+    top_by_regime: "results_intraday/top/by_regime/"
+    summary: "results_intraday/summary/summary.json"
+    portfolios: "results_intraday/portfolios/portfolios.json"
+
+# Regime detection
+regimes:
+  enabled: true
+  types:
+    - bull
+    - bear
+    - ranging
+  min_strategies_per_regime: 2
+
+# Realtime (будет включено после оптимизации)
+realtime:
+  enabled: false
+  update_interval: 60
+  save_positions: true
+  max_hold_days: 5  # Максимум 5 дней
+  close_on_weekend: true  # Закрывать позиции на выходные

@@ -1,0 +1,2113 @@
+{
+  "start_time": "2026-03-26T15:23:29.290393",
+  "tickers": {
+    "ROSN": {
+      "1h": {
+        "file": "data/intraday/1h/ROSN.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/ROSN.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/ROSN.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "NVTK": {
+      "1h": {
+        "file": "data/intraday/1h/NVTK.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/NVTK.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/NVTK.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "SBER": {
+      "1h": {
+        "file": "data/intraday/1h/SBER.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/SBER.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/SBER.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "LKOH": {
+      "1h": {
+        "file": "data/intraday/1h/LKOH.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/LKOH.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/LKOH.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "T": {
+      "1h": {
+        "file": "data/intraday/1h/T.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/T.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/T.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "VTBR": {
+      "1h": {
+        "file": "data/intraday/1h/VTBR.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/VTBR.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/VTBR.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "PLZL": {
+      "1h": {
+        "file": "data/intraday/1h/PLZL.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/PLZL.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/PLZL.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "PHOR": {
+      "1h": {
+        "file": "data/intraday/1h/PHOR.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/PHOR.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/PHOR.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "TATN": {
+      "1h": {
+        "file": "data/intraday/1h/TATN.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/TATN.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/TATN.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "YDEX": {
+      "1h": {
+        "file": "data/intraday/1h/YDEX.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/YDEX.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/YDEX.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "X5": {
+      "1h": {
+        "file": "data/intraday/1h/X5.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/X5.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/X5.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "OZON": {
+      "1h": {
+        "file": "data/intraday/1h/OZON.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/OZON.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/OZON.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "GAZP": {
+      "1h": {
+        "file": "data/intraday/1h/GAZP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/GAZP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/GAZP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "RNFT": {
+      "1h": {
+        "file": "data/intraday/1h/RNFT.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/RNFT.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/RNFT.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "VKCO": {
+      "1h": {
+        "file": "data/intraday/1h/VKCO.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/VKCO.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/VKCO.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "SMLT": {
+      "1h": {
+        "file": "data/intraday/1h/SMLT.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/SMLT.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/SMLT.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "SIBN": {
+      "1h": {
+        "file": "data/intraday/1h/SIBN.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/SIBN.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/SIBN.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "SBERP": {
+      "1h": {
+        "file": "data/intraday/1h/SBERP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/SBERP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/SBERP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "PIKK": {
+      "1h": {
+        "file": "data/intraday/1h/PIKK.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/PIKK.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/PIKK.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "TRNFP": {
+      "1h": {
+        "file": "data/intraday/1h/TRNFP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/TRNFP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/TRNFP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "EUTR": {
+      "1h": {
+        "file": "data/intraday/1h/EUTR.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/EUTR.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/EUTR.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "WUSH": {
+      "1h": {
+        "file": "data/intraday/1h/WUSH.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/WUSH.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/WUSH.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "CHMF": {
+      "1h": {
+        "file": "data/intraday/1h/CHMF.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/CHMF.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/CHMF.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "MGNT": {
+      "1h": {
+        "file": "data/intraday/1h/MGNT.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/MGNT.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/MGNT.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "TATNP": {
+      "1h": {
+        "file": "data/intraday/1h/TATNP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/TATNP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/TATNP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "IVAT": {
+      "1h": {
+        "file": "data/intraday/1h/IVAT.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/IVAT.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/IVAT.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "DOMRF": {
+      "1h": {
+        "file": "data/intraday/1h/DOMRF.csv",
+        "rows": 85,
+        "from": "2025-11-20 00:00:00",
+        "to": "2026-03-25 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/DOMRF.csv",
+        "rows": 85,
+        "from": "2025-11-20 00:00:00",
+        "to": "2026-03-25 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/DOMRF.csv",
+        "rows": 85,
+        "from": "2025-11-20 00:00:00",
+        "to": "2026-03-25 00:00:00"
+      },
+      "downloaded": true
+    },
+    "HEAD": {
+      "1h": {
+        "file": "data/intraday/1h/HEAD.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/HEAD.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/HEAD.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "MTLR": {
+      "1h": {
+        "file": "data/intraday/1h/MTLR.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/MTLR.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/MTLR.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "POSI": {
+      "1h": {
+        "file": "data/intraday/1h/POSI.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/POSI.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/POSI.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "ENPG": {
+      "1h": {
+        "file": "data/intraday/1h/ENPG.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/ENPG.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/ENPG.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "LENT": {
+      "1h": {
+        "file": "data/intraday/1h/LENT.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/LENT.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/LENT.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "GMKN": {
+      "1h": {
+        "file": "data/intraday/1h/GMKN.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/GMKN.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/GMKN.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "RAGR": {
+      "1h": {
+        "file": "data/intraday/1h/RAGR.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/RAGR.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/RAGR.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "CNRU": {
+      "1h": {
+        "file": "data/intraday/1h/CNRU.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/CNRU.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/CNRU.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "RUAL": {
+      "1h": {
+        "file": "data/intraday/1h/RUAL.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/RUAL.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/RUAL.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "SNGSP": {
+      "1h": {
+        "file": "data/intraday/1h/SNGSP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/SNGSP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/SNGSP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "BANEP": {
+      "1h": {
+        "file": "data/intraday/1h/BANEP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/BANEP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/BANEP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "ASTR": {
+      "1h": {
+        "file": "data/intraday/1h/ASTR.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/ASTR.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/ASTR.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "SFIN": {
+      "1h": {
+        "file": "data/intraday/1h/SFIN.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/SFIN.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/SFIN.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "DIAS": {
+      "1h": {
+        "file": "data/intraday/1h/DIAS.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/DIAS.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/DIAS.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "MDMG": {
+      "1h": {
+        "file": "data/intraday/1h/MDMG.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/MDMG.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/MDMG.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "LEAS": {
+      "1h": {
+        "file": "data/intraday/1h/LEAS.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/LEAS.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/LEAS.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "FLOT": {
+      "1h": {
+        "file": "data/intraday/1h/FLOT.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/FLOT.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/FLOT.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "BELU": {
+      "1h": {
+        "file": "data/intraday/1h/BELU.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/BELU.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/BELU.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "DATA": {
+      "1h": {
+        "file": "data/intraday/1h/DATA.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/DATA.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/DATA.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "MAGN": {
+      "1h": {
+        "file": "data/intraday/1h/MAGN.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/MAGN.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/MAGN.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "MBNK": {
+      "1h": {
+        "file": "data/intraday/1h/MBNK.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/MBNK.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/MBNK.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "VSEH": {
+      "1h": {
+        "file": "data/intraday/1h/VSEH.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/VSEH.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/VSEH.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "MTSS": {
+      "1h": {
+        "file": "data/intraday/1h/MTSS.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/MTSS.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/MTSS.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "AFLT": {
+      "1h": {
+        "file": "data/intraday/1h/AFLT.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/AFLT.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/AFLT.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "NLMK": {
+      "1h": {
+        "file": "data/intraday/1h/NLMK.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/NLMK.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/NLMK.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "ALRS": {
+      "1h": {
+        "file": "data/intraday/1h/ALRS.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/ALRS.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/ALRS.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "BANE": {
+      "1h": {
+        "file": "data/intraday/1h/BANE.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/BANE.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/BANE.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "AKRN": {
+      "1h": {
+        "file": "data/intraday/1h/AKRN.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/AKRN.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/AKRN.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "UWGN": {
+      "1h": {
+        "file": "data/intraday/1h/UWGN.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/UWGN.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/UWGN.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "MOEX": {
+      "1h": {
+        "file": "data/intraday/1h/MOEX.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/MOEX.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/MOEX.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "PRMD": {
+      "1h": {
+        "file": "data/intraday/1h/PRMD.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/PRMD.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/PRMD.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "MVID": {
+      "1h": {
+        "file": "data/intraday/1h/MVID.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/MVID.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/MVID.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "AQUA": {
+      "1h": {
+        "file": "data/intraday/1h/AQUA.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/AQUA.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/AQUA.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "GCHE": {
+      "1h": {
+        "file": "data/intraday/1h/GCHE.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/GCHE.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/GCHE.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "ETLN": {
+      "1h": {
+        "file": "data/intraday/1h/ETLN.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/ETLN.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/ETLN.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "LSRG": {
+      "1h": {
+        "file": "data/intraday/1h/LSRG.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/LSRG.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/LSRG.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "RTKM": {
+      "1h": {
+        "file": "data/intraday/1h/RTKM.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/RTKM.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/RTKM.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "SELG": {
+      "1h": {
+        "file": "data/intraday/1h/SELG.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/SELG.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/SELG.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "BSPB": {
+      "1h": {
+        "file": "data/intraday/1h/BSPB.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/BSPB.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/BSPB.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "VSMO": {
+      "1h": {
+        "file": "data/intraday/1h/VSMO.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/VSMO.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/VSMO.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "RKKE": {
+      "1h": {
+        "file": "data/intraday/1h/RKKE.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/RKKE.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/RKKE.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "SVAV": {
+      "1h": {
+        "file": "data/intraday/1h/SVAV.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/SVAV.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/SVAV.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "RENI": {
+      "1h": {
+        "file": "data/intraday/1h/RENI.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/RENI.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/RENI.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "HNFG": {
+      "1h": {
+        "file": "data/intraday/1h/HNFG.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/HNFG.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/HNFG.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "GEMC": {
+      "1h": {
+        "file": "data/intraday/1h/GEMC.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/GEMC.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/GEMC.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "GLRX": {
+      "1h": {
+        "file": "data/intraday/1h/GLRX.csv",
+        "rows": 99,
+        "from": "2025-10-31 00:00:00",
+        "to": "2026-03-25 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/GLRX.csv",
+        "rows": 99,
+        "from": "2025-10-31 00:00:00",
+        "to": "2026-03-25 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/GLRX.csv",
+        "rows": 99,
+        "from": "2025-10-31 00:00:00",
+        "to": "2026-03-25 00:00:00"
+      },
+      "downloaded": true
+    },
+    "BAZA": {
+      "1h": {
+        "file": "data/intraday/1h/BAZA.csv",
+        "rows": 71,
+        "from": "2025-12-10 00:00:00",
+        "to": "2026-03-25 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/BAZA.csv",
+        "rows": 71,
+        "from": "2025-12-10 00:00:00",
+        "to": "2026-03-25 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/BAZA.csv",
+        "rows": 71,
+        "from": "2025-12-10 00:00:00",
+        "to": "2026-03-25 00:00:00"
+      },
+      "downloaded": true
+    },
+    "SOFL": {
+      "1h": {
+        "file": "data/intraday/1h/SOFL.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/SOFL.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/SOFL.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "DELI": {
+      "1h": {
+        "file": "data/intraday/1h/DELI.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/DELI.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/DELI.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "FESH": {
+      "1h": {
+        "file": "data/intraday/1h/FESH.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/FESH.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/FESH.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "LNZLP": {
+      "1h": {
+        "file": "data/intraday/1h/LNZLP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/LNZLP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/LNZLP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "SNGS": {
+      "1h": {
+        "file": "data/intraday/1h/SNGS.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/SNGS.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/SNGS.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "AFKS": {
+      "1h": {
+        "file": "data/intraday/1h/AFKS.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/AFKS.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/AFKS.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "RASP": {
+      "1h": {
+        "file": "data/intraday/1h/RASP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/RASP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/RASP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "OZPH": {
+      "1h": {
+        "file": "data/intraday/1h/OZPH.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/OZPH.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/OZPH.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "NKHP": {
+      "1h": {
+        "file": "data/intraday/1h/NKHP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/NKHP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/NKHP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "SVCB": {
+      "1h": {
+        "file": "data/intraday/1h/SVCB.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/SVCB.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/SVCB.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "GTRK": {
+      "1h": {
+        "file": "data/intraday/1h/GTRK.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/GTRK.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/GTRK.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "MTLRP": {
+      "1h": {
+        "file": "data/intraday/1h/MTLRP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/MTLRP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/MTLRP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "LNZL": {
+      "1h": {
+        "file": "data/intraday/1h/LNZL.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/LNZL.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/LNZL.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "LSNGP": {
+      "1h": {
+        "file": "data/intraday/1h/LSNGP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/LSNGP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/LSNGP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "IRAO": {
+      "1h": {
+        "file": "data/intraday/1h/IRAO.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/IRAO.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/IRAO.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "KAZT": {
+      "1h": {
+        "file": "data/intraday/1h/KAZT.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/KAZT.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/KAZT.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "TRMK": {
+      "1h": {
+        "file": "data/intraday/1h/TRMK.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/TRMK.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/TRMK.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "RTKMP": {
+      "1h": {
+        "file": "data/intraday/1h/RTKMP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/RTKMP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/RTKMP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "UGLD": {
+      "1h": {
+        "file": "data/intraday/1h/UGLD.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/UGLD.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/UGLD.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "KRKNP": {
+      "1h": {
+        "file": "data/intraday/1h/KRKNP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/KRKNP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/KRKNP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "CHMK": {
+      "1h": {
+        "file": "data/intraday/1h/CHMK.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/CHMK.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/CHMK.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "SGZH": {
+      "1h": {
+        "file": "data/intraday/1h/SGZH.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/SGZH.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/SGZH.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "MGTSP": {
+      "1h": {
+        "file": "data/intraday/1h/MGTSP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/MGTSP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/MGTSP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "PMSBP": {
+      "1h": {
+        "file": "data/intraday/1h/PMSBP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/PMSBP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/PMSBP.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "UNKL": {
+      "1h": {
+        "file": "data/intraday/1h/UNKL.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/UNKL.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/UNKL.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    },
+    "KMAZ": {
+      "1h": {
+        "file": "data/intraday/1h/KMAZ.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "15m": {
+        "file": "data/intraday/15m/KMAZ.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "4h": {
+        "file": "data/intraday/4h/KMAZ.csv",
+        "rows": 100,
+        "from": "2025-03-26 00:00:00",
+        "to": "2025-08-15 00:00:00"
+      },
+      "downloaded": true
+    }
+  },
+  "intervals": {
+    "1h": "60",
+    "15m": "10",
+    "4h": "240"
+  },
+  "days": 365,
+  "errors": [],
+  "end_time": "2026-03-26T15:24:08.772705"
+}

@@ -1,0 +1,38 @@
+{
+  "best_tickers": [
+    "SELG",
+    "RTKM",
+    "PMSBP",
+    "VRSB",
+    "KLVZ",
+    "VSEH",
+    "SVAV",
+    "AKRN",
+    "UNAC",
+    "LSNG"
+  ],
+  "worst_tickers": [
+    "MBNK",
+    "GCHE",
+    "LENT",
+    "KAZT",
+    "WUSH",
+    "NKNC",
+    "SGZH",
+    "LKOH",
+    "TRNFP",
+    "TGKN"
+  ],
+  "best_strategies": [
+    "SMA_5_15",
+    "EMA_5_20",
+    "EMA_3_12"
+  ],
+  "worst_strategies": [
+    "EMA_3_12",
+    "EMA_5_20",
+    "SMA_5_15"
+  ],
+  "best_action": "BUY",
+  "best_position_range": "(4800.004, 12007.968]"
+}
